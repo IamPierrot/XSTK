@@ -1,0 +1,1404 @@
+Product_Collection,Vertical_Segment,Recommended_Customer_Price,nb_of_Cores,nb_of_Threads,Processor_Base_Frequency,TDP,Cache,Lithography,Max_Memory_Size,Max_nb_of_Memory_Channels,Max_Memory_Bandwidth,Instruction_Set,Cache_Size,Cache_Type
+Core,Mobile,393.0,2,4.0,1.3,4.5,4 MB SmartCache,14,16.0,2.0,29.8,64-bit,4.0,SmartCache
+Core,Mobile,297.0,4,8.0,1.6,15.0,6 MB SmartCache,14,32.0,2.0,34.1,64-bit,6.0,SmartCache
+Core,Mobile,409.0,4,8.0,1.8,15.0,8 MB SmartCache,14,32.0,2.0,34.1,64-bit,8.0,SmartCache
+Core,Desktop,305.0,4,8.0,3.6,130.0,10 MB SmartCache,32,64.23,4.0,51.2,64-bit,10.0,SmartCache
+Core,Mobile,281.0,2,4.0,1.2,4.5,4 MB SmartCache,14,16.0,2.0,29.8,64-bit,4.0,SmartCache
+Celeron,Mobile,107.0,2,2.0,1.5,15.0,2 MB,14,16.0,2.0,25.6,64-bit,2.0,Normal
+Celeron,Mobile,107.0,2,2.0,1.46,4.3,1 MB,22,4.0,1.0,5.85,64-bit,1.0,Normal
+Celeron,Desktop,107.0,2,2.0,2.41,10.0,1 MB L2,22,8.0,2.0,25.6,64-bit,1.0,L2
+Celeron,Desktop,42.0,2,2.0,2.6,55.0,2 MB SmartCache,22,32.0,2.0,21.0,64-bit,2.0,SmartCache
+Pentium,Mobile,134.0,2,2.0,2.4,35.0,2 MB SmartCache,22,32.0,2.0,25.6,64-bit,2.0,SmartCache
+Pentium,Mobile,161.0,2,4.0,1.9,15.0,2 MB,14,16.0,2.0,25.6,64-bit,2.0,Normal
+Pentium,Mobile,161.0,2,4.0,2.1,15.0,2 MB SmartCache,14,32.0,2.0,34.1,64-bit,2.0,SmartCache
+Pentium,Mobile,161.0,4,4.0,1.6,6.0,2 MB L2,14,8.0,2.0,25.6,64-bit,2.0,L2
+Pentium,Desktop,94.0,4,4.0,2.41,10.0,2 MB L2,22,8.0,2.0,25.6,64-bit,2.0,L2
+Pentium,Desktop,94.0,4,4.0,2.41,10.0,2 MB L2,22,8.0,2.0,21.3,64-bit,2.0,L2
+Pentium,Desktop,94.0,4,4.0,1.6,6.5,2 MB L2,14,8.0,2.0,25.6,64-bit,2.0,L2
+Pentium,Desktop,161.0,4,4.0,1.5,10.0,2 MB,14,8.0,2.0,25.6,64-bit,2.0,Normal
+Pentium,Mobile,161.0,4,4.0,1.6,6.0,2 MB L2,14,8.0,2.0,25.6,64-bit,2.0,L2
+Pentium,Mobile,161.0,4,4.0,2.0,7.5,2 MB,22,8.0,2.0,25.6,64-bit,2.0,Normal
+Pentium,Mobile,161.0,4,4.0,2.17,7.5,2 MB,22,8.0,2.0,25.6,64-bit,2.0,Normal
+Pentium,Mobile,161.0,4,4.0,2.16,7.5,2 MB,22,8.0,2.0,25.6,64-bit,2.0,Normal
+Pentium,Mobile,161.0,4,4.0,2.16,7.5,2 MB L2,22,8.0,2.0,21.32,64-bit,2.0,L2
+Pentium,Mobile,161.0,4,4.0,1.1,6.0,2 MB L2,14,8.0,2.0,25.6,64-bit,2.0,L2
+Pentium,Mobile,161.0,2,4.0,1.5,6.0,2 MB SmartCache,14,16.0,2.0,29.8,64-bit,2.0,SmartCache
+Pentium,Mobile,161.0,2,4.0,1.6,6.0,2 MB SmartCache,14,16.0,2.0,29.8,64-bit,2.0,SmartCache
+Pentium,Mobile,161.0,2,4.0,1.5,6.0,2 MB SmartCache,14,16.0,2.0,29.8,64-bit,2.0,SmartCache
+Pentium,Mobile,161.0,2,4.0,2.3,15.0,2 MB SmartCache,14,32.0,2.0,34.1,64-bit,2.0,SmartCache
+Pentium,Mobile,161.0,2,2.0,1.9,15.0,2 MB,14,16.0,2.0,25.6,64-bit,2.0,Normal
+Pentium,Mobile,161.0,2,2.0,1.2,11.5,2 MB SmartCache,22,16.0,2.0,25.6,64-bit,2.0,SmartCache
+Pentium,Mobile,134.0,2,2.0,2.4,37.0,2 MB,22,32.0,2.0,25.6,64-bit,2.0,Normal
+Pentium,Mobile,134.0,2,2.0,1.2,11.5,2 MB SmartCache,22,16.0,2.0,25.6,64-bit,2.0,SmartCache
+Pentium,Mobile,161.0,2,2.0,1.7,15.0,2 MB SmartCache,22,16.0,2.0,25.6,64-bit,2.0,SmartCache
+Pentium,Mobile,161.0,2,2.0,1.7,15.0,2 MB SmartCache,22,16.0,2.0,25.6,64-bit,2.0,SmartCache
+Pentium,Mobile,134.0,2,2.0,2.3,37.0,2 MB SmartCache,22,32.0,2.0,25.6,64-bit,2.0,SmartCache
+Pentium,Mobile,134.0,2,2.0,1.8,17.0,2 MB SmartCache,22,32.0,2.0,25.6,64-bit,2.0,SmartCache
+Pentium,Mobile,134.0,2,2.0,2.5,35.0,2 MB SmartCache,22,32.0,2.0,25.6,64-bit,2.0,SmartCache
+Pentium,Mobile,134.0,2,2.0,1.9,17.0,2 MB SmartCache,22,32.0,2.0,25.6,64-bit,2.0,SmartCache
+Pentium,Mobile,134.0,2,2.0,1.1,10.0,2 MB SmartCache,22,32.0,2.0,25.6,64-bit,2.0,SmartCache
+Pentium,Mobile,134.0,2,2.0,2.1,35.0,1 MB SmartCache,22,32.0,2.0,25.6,64-bit,1.0,SmartCache
+Pentium,Mobile,86.0,4,4.0,2.41,10.0,2 MB L2,22,8.0,2.0,21.3,64-bit,2.0,L2
+Pentium,Server,86.0,2,2.0,1.2,40.0,5 MB SmartCache,32,375.0,2.0,25.0,64-bit,5.0,SmartCache
+Pentium,Embedded,156.0,2,2.0,1.4,40.0,6 MB SmartCache,22,384.0,2.0,38.4,64-bit,6.0,SmartCache
+Legacy,Desktop,64.0,2,2.0,2.6,65.0,3 MB SmartCache,32,32.0,2.0,17.0,64-bit,3.0,SmartCache
+Legacy,Desktop,73.5,2,2.0,2.2,35.0,3 MB SmartCache,32,32.0,2.0,17.0,64-bit,3.0,SmartCache
+Legacy,Embedded,168.0,2,4.0,1.5,15.0,3 MB L3,130,32.0,2.0,21.3,64-bit,3.0,L3
+Legacy,Desktop,75.0,2,2.0,2.8,65.0,3 MB SmartCache,32,32.0,2.0,21.0,64-bit,3.0,SmartCache
+Legacy,Desktop,75.0,2,2.0,2.6,65.0,3 MB SmartCache,32,32.0,2.0,17.0,64-bit,3.0,SmartCache
+Legacy,Desktop,71.0,2,2.0,2.9,65.0,3 MB SmartCache,32,32.0,2.0,21.0,64-bit,3.0,SmartCache
+Legacy,Desktop,64.0,2,2.0,2.7,65.0,3 MB SmartCache,32,32.0,2.0,17.0,64-bit,3.0,SmartCache
+Legacy,Desktop,75.0,2,2.0,3.0,65.0,3 MB SmartCache,32,32.0,2.0,21.0,64-bit,3.0,SmartCache
+Legacy,Desktop,72.0,2,2.0,2.3,35.0,3 MB SmartCache,32,32.0,2.0,17.0,64-bit,3.0,SmartCache
+Legacy,Desktop,316.0,2,2.0,2.6,35.0,3 MB SmartCache,32,32.0,2.0,21.0,64-bit,3.0,SmartCache
+Legacy,Mobile,316.0,2,2.0,2.0,35.0,2 MB L3,32,16.0,2.0,21.3,64-bit,2.0,L3
+Legacy,Desktop,316.0,2,2.0,2.7,65.0,3 MB SmartCache,32,32.0,2.0,17.0,64-bit,3.0,SmartCache
+Legacy,Mobile,224.0,2,2.0,2.1,35.0,2 MB L3,32,16.0,2.0,21.3,64-bit,2.0,L3
+Legacy,Desktop,82.0,2,2.0,3.1,65.0,3 MB SmartCache,32,32.0,2.0,21.0,64-bit,3.0,SmartCache
+Legacy,Desktop,64.0,2,2.0,2.8,65.0,3 MB SmartCache,32,32.0,2.0,17.0,64-bit,3.0,SmartCache
+Legacy,Desktop,68.0,2,2.0,2.4,35.0,3 MB SmartCache,32,32.0,2.0,17.0,64-bit,3.0,SmartCache
+Legacy,Mobile,81.0,2,2.0,2.2,35.0,2 MB L3,32,16.0,2.0,21.3,64-bit,2.0,L3
+Legacy,Mobile,81.0,2,2.0,1.2,17.0,2 MB L3,32,8.01,2.0,21.3,64-bit,2.0,L3
+Legacy,Desktop,64.0,2,2.0,2.9,65.0,3 MB SmartCache,32,32.0,2.0,17.0,64-bit,3.0,SmartCache
+Legacy,Mobile,64.0,2,2.0,2.3,35.0,2 MB L3,32,16.0,2.0,21.3,64-bit,2.0,L3
+Legacy,Mobile,64.0,2,2.0,1.3,17.0,2 MB L3,32,16.0,2.0,21.3,64-bit,2.0,L3
+Legacy,Mobile,64.0,2,2.0,2.27,35.0,3 MB SmartCache,32,8.0,2.0,17.1,64-bit,3.0,SmartCache
+Legacy,Desktop,64.0,2,2.0,2.93,73.0,3 MB SmartCache,32,16.38,2.0,17.0,64-bit,3.0,SmartCache
+Legacy,Mobile,423.0,2,2.0,2.4,35.0,2 MB,32,16.0,2.0,21.3,64-bit,2.0,Normal
+Legacy,Desktop,64.0,2,2.0,2.5,35.0,3 MB SmartCache,32,32.0,2.0,17.0,64-bit,3.0,SmartCache
+Legacy,Mobile,64.0,2,2.0,1.4,17.0,2 MB L3,32,16.38,2.0,21.3,64-bit,2.0,L3
+Legacy,Mobile,64.0,2,2.0,2.13,35.0,3 MB SmartCache,32,8.0,2.0,17.1,64-bit,3.0,SmartCache
+Legacy,Desktop,86.5,2,2.0,2.8,73.0,3 MB SmartCache,32,16.38,2.0,17.0,64-bit,3.0,SmartCache
+Legacy,Mobile,316.0,2,2.0,1.5,17.0,2 MB,32,16.38,2.0,21.3,64-bit,2.0,Normal
+Legacy,Mobile,316.0,2,2.0,2.0,35.0,3 MB SmartCache,32,8.0,2.0,17.1,64-bit,3.0,SmartCache
+Legacy,Mobile,316.0,2,2.0,1.33,18.0,3 MB SmartCache,32,8.0,2.0,12.8,64-bit,3.0,SmartCache
+Legacy,Desktop,316.0,2,2.0,2.8,73.0,3 MB SmartCache,32,16.38,2.0,17.0,64-bit,3.0,SmartCache
+Legacy,Mobile,74.0,2,2.0,1.6,17.0,2 MB L3,32,16.0,2.0,21.3,64-bit,2.0,L3
+Legacy,Mobile,74.0,2,2.0,1.2,18.0,3 MB SmartCache,32,8.0,2.0,12.8,64-bit,3.0,SmartCache
+Legacy,Mobile,74.0,2,2.0,1.86,35.0,3 MB SmartCache,32,8.0,2.0,17.1,64-bit,3.0,SmartCache
+Celeron,Desktop,42.0,2,2.0,2.3,35.0,2 MB SmartCache,22,32.0,2.0,21.0,64-bit,2.0,SmartCache
+Celeron,Desktop,41.0,2,2.0,2.7,55.0,2 MB SmartCache,22,32.0,2.0,21.0,64-bit,2.0,SmartCache
+Celeron,Desktop,42.0,2,2.0,2.4,35.0,2 MB SmartCache,22,32.0,2.0,21.0,64-bit,2.0,SmartCache
+Celeron,Desktop,42.0,2,2.0,2.7,53.0,2 MB SmartCache,22,32.0,2.0,21.3,64-bit,2.0,SmartCache
+Celeron,Desktop,52.0,2,2.0,2.8,55.0,2 MB SmartCache,22,32.0,2.0,21.0,64-bit,2.0,SmartCache
+Celeron,Desktop,42.0,2,2.0,2.4,35.0,2 MB SmartCache,22,32.0,2.0,21.3,64-bit,2.0,SmartCache
+Celeron,Embedded,42.0,2,2.0,2.2,35.0,2 MB SmartCache,22,32.0,2.0,21.3,64-bit,2.0,SmartCache
+Celeron,Desktop,52.0,2,2.0,2.8,53.0,2 MB SmartCache,22,32.0,2.0,21.3,64-bit,2.0,SmartCache
+Celeron,Desktop,42.0,2,2.0,2.8,53.0,2 MB,22,32.0,2.0,21.3,64-bit,2.0,Normal
+Celeron,Desktop,42.0,2,2.0,2.5,35.0,2 MB,22,32.0,2.0,21.3,64-bit,2.0,Normal
+Celeron,Desktop,52.0,2,2.0,2.9,53.0,2 MB,22,32.0,2.0,21.3,64-bit,2.0,Normal
+Celeron,Desktop,42.0,2,2.0,2.8,51.0,2 MB SmartCache,14,64.0,2.0,34.1,64-bit,2.0,SmartCache
+Celeron,Desktop,42.0,2,2.0,2.6,35.0,2 MB SmartCache,14,64.0,2.0,34.1,64-bit,2.0,SmartCache
+Celeron,Embedded,107.0,2,2.0,2.4,35.0,2 MB SmartCache,14,64.0,2.0,34.1,64-bit,2.0,SmartCache
+Celeron,Embedded,42.0,2,2.0,2.3,35.0,2 MB SmartCache,14,64.0,2.0,34.1,64-bit,2.0,SmartCache
+Celeron,Desktop,52.0,2,2.0,2.9,51.0,2 MB SmartCache,14,64.0,2.0,34.1,64-bit,2.0,SmartCache
+Celeron,Embedded,107.0,2,2.0,1.6,25.0,2 MB SmartCache,14,64.0,2.0,34.1,64-bit,2.0,SmartCache
+Celeron,Desktop,42.0,2,2.0,2.9,51.0,2 MB,14,64.0,2.0,25.6,64-bit,2.0,Normal
+Celeron,Desktop,42.0,2,2.0,2.9,54.0,2 MB,14,64.0,2.0,25.6,64-bit,2.0,Normal
+Celeron,Desktop,42.0,2,2.0,2.7,35.0,2 MB,14,64.0,2.0,25.6,64-bit,2.0,Normal
+Celeron,Desktop,42.0,2,2.0,2.7,35.0,2 MB,14,64.0,2.0,25.6,64-bit,2.0,Normal
+Celeron,Desktop,52.0,2,2.0,3.0,51.0,2 MB,14,64.0,2.0,25.6,64-bit,2.0,Normal
+Celeron,Desktop,72.0,2,2.0,2.41,10.0,1 MB L2,22,8.0,2.0,25.6,64-bit,1.0,L2
+Celeron,Desktop,82.0,4,4.0,2.0,10.0,2 MB L2,22,8.0,2.0,25.6,64-bit,2.0,L2
+Celeron,Desktop,82.0,4,4.0,2.0,10.0,2 MB L2,22,8.0,2.0,25.6,64-bit,2.0,L2
+Celeron,Desktop,107.0,2,2.0,1.6,6.0,2 MB L2,14,8.0,2.0,25.6,64-bit,2.0,L2
+Celeron,Desktop,107.0,4,4.0,1.6,6.0,2 MB L2,14,8.0,2.0,25.6,64-bit,2.0,L2
+Celeron,Desktop,107.0,2,2.0,2.0,10.0,2 MB,14,8.0,2.0,25.6,64-bit,2.0,Normal
+Celeron,Desktop,107.0,4,4.0,1.5,10.0,2 MB,14,8.0,2.0,25.6,64-bit,2.0,Normal
+Celeron,Mobile,107.0,2,2.0,1.6,4.5,1 MB,22,4.0,1.0,5.85,64-bit,1.0,Normal
+Celeron,Mobile,107.0,2,2.0,1.58,4.3,1 MB,22,4.0,1.0,5.85,64-bit,1.0,Normal
+Celeron,Mobile,107.0,2,2.0,1.58,4.5,1 MB L2,22,4.0,1.0,10.66,64-bit,1.0,L2
+Celeron,Mobile,107.0,2,2.0,2.0,7.5,1 MB,22,8.0,2.0,25.6,64-bit,1.0,Normal
+Celeron,Mobile,107.0,2,2.0,1.86,7.5,1 MB,22,8.0,2.0,25.6,64-bit,1.0,Normal
+Celeron,Mobile,107.0,2,2.0,2.13,7.5,1 MB,22,8.0,2.0,25.6,64-bit,1.0,Normal
+Celeron,Mobile,107.0,2,2.0,2.16,7.5,1 MB,22,8.0,2.0,25.6,64-bit,1.0,Normal
+Celeron,Mobile,107.0,2,2.0,2.16,7.5,1 MB L2,22,8.0,2.0,21.32,64-bit,1.0,L2
+Celeron,Mobile,107.0,4,4.0,1.6,7.5,2 MB,22,8.79,2.0,25.6,64-bit,2.0,Normal
+Celeron,Mobile,107.0,4,4.0,1.86,7.5,2 MB,22,8.0,2.0,25.6,64-bit,2.0,Normal
+Celeron,Mobile,107.0,4,4.0,1.83,7.5,2 MB,22,8.0,2.0,25.6,64-bit,2.0,Normal
+Celeron,Mobile,107.0,4,4.0,1.83,7.5,2 MB L2,22,8.0,2.0,21.32,64-bit,2.0,L2
+Celeron,Mobile,107.0,4,4.0,1.1,6.0,2 MB L2,14,8.0,2.0,25.6,64-bit,2.0,L2
+Celeron,Mobile,107.0,2,2.0,1.1,6.0,2 MB L2,14,8.0,2.0,25.6,64-bit,2.0,L2
+Celeron,Mobile,107.0,4,4.0,1.6,6.0,2 MB L2,14,8.0,2.0,25.6,64-bit,2.0,L2
+Celeron,Mobile,107.0,4,4.0,1.6,6.0,2 MB L2,14,8.0,2.0,25.6,64-bit,2.0,L2
+Celeron,Mobile,107.0,2,2.0,1.6,6.0,2 MB L2,14,8.0,2.0,25.6,64-bit,2.0,L2
+Celeron,Mobile,107.0,2,2.0,1.6,6.0,2 MB L2,14,8.0,2.0,25.6,64-bit,2.0,L2
+Celeron,Mobile,107.0,2,2.0,1.04,4.0,2 MB L2,14,8.0,2.0,25.6,64-bit,2.0,L2
+Celeron,Mobile,107.0,2,2.0,1.04,4.0,2 MB L2,14,8.0,2.0,25.6,64-bit,2.0,L2
+Celeron,Mobile,107.0,2,2.0,1.7,15.0,2 MB,14,16.0,2.0,25.6,64-bit,2.0,Normal
+Celeron,Mobile,107.0,2,2.0,1.7,15.0,2 MB,14,16.0,2.0,25.6,64-bit,2.0,Normal
+Celeron,Mobile,107.0,2,2.0,1.9,15.0,2 MB,14,16.0,2.0,25.6,64-bit,2.0,Normal
+Celeron,Mobile,107.0,2,2.0,1.6,15.0,2 MB SmartCache,14,32.0,2.0,34.1,64-bit,2.0,SmartCache
+Celeron,Mobile,107.0,2,2.0,2.0,15.0,2 MB SmartCache,14,32.0,2.0,34.1,64-bit,2.0,SmartCache
+Celeron,Mobile,107.0,2,2.0,1.8,15.0,2 MB SmartCache,14,32.0,2.0,34.1,64-bit,2.0,SmartCache
+Celeron,Mobile,107.0,2,2.0,1.5,6.0,2 MB SmartCache,14,16.0,2.0,29.8,64-bit,2.0,SmartCache
+Celeron,Mobile,107.0,2,2.0,2.2,15.0,2 MB SmartCache,14,32.0,2.0,34.1,64-bit,2.0,SmartCache
+Core,Mobile,281.0,2,4.0,1.2,4.5,4 MB SmartCache,14,16.0,2.0,29.8,64-bit,4.0,SmartCache
+Core,Mobile,281.0,2,4.0,2.5,15.0,3 MB SmartCache,14,32.0,2.0,34.1,64-bit,3.0,SmartCache
+Core,Mobile,304.0,2,4.0,2.2,15.0,4 MB,14,32.0,2.0,34.1,64-bit,4.0,Normal
+Core,Mobile,304.0,2,4.0,3.1,28.0,4 MB,14,32.0,2.0,34.1,64-bit,4.0,Normal
+Core,Mobile,304.0,2,4.0,3.3,28.0,4 MB,14,32.0,2.0,34.1,64-bit,4.0,Normal
+Core,Mobile,250.0,4,4.0,2.5,45.0,6 MB,14,64.0,2.0,34.1,64-bit,6.0,Normal
+Core,Mobile,281.0,2,4.0,2.6,15.0,3 MB SmartCache,14,32.0,2.0,34.1,64-bit,3.0,SmartCache
+Core,Mobile,304.0,2,4.0,2.3,15.0,4 MB,14,32.0,2.0,34.1,64-bit,4.0,Normal
+Core,Desktop,182.0,4,4.0,3.0,65.0,6 MB SmartCache,14,64.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,184.5,4,4.0,2.4,35.0,6 MB SmartCache,14,64.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Embedded,250.0,4,4.0,2.9,45.0,6 MB,14,64.0,2.0,34.1,64-bit,6.0,Normal
+Core,Mobile,250.0,4,4.0,2.8,45.0,6 MB,14,64.0,2.0,34.1,64-bit,6.0,Normal
+Core,Embedded,250.0,4,4.0,2.1,25.0,6 MB,14,64.0,2.0,34.1,64-bit,6.0,Normal
+Core,Desktop,197.0,4,4.0,2.7,35.0,6 MB SmartCache,14,64.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,197.0,4,4.0,3.4,65.0,6 MB SmartCache,14,64.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,218.5,4,4.0,3.5,65.0,6 MB SmartCache,14,64.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,218.5,4,4.0,2.8,35.0,6 MB SmartCache,14,64.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,242.5,4,4.0,3.8,91.0,6 MB SmartCache,14,64.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,1096.0,4,8.0,2.9,55.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Core,Desktop,594.0,6,12.0,3.2,130.0,12 MB SmartCache,32,64.23,4.0,51.2,64-bit,12.0,SmartCache
+Core,Mobile,1096.0,4,8.0,3.0,55.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Core,Desktop,1059.0,6,12.0,3.3,130.0,15 MB SmartCache,32,64.0,4.0,51.2,64-bit,15.0,SmartCache
+Core,Desktop,1059.0,6,12.0,3.5,150.0,15 MB SmartCache,32,64.45,4.0,51.2,64-bit,15.0,SmartCache
+Core,Desktop,332.0,4,8.0,3.7,130.0,10 MB SmartCache,22,64.0,4.0,59.7,64-bit,10.0,SmartCache
+Core,Mobile,332.0,4,8.0,3.0,57.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Core,Desktop,594.0,6,12.0,3.4,130.0,12 MB SmartCache,22,64.0,4.0,59.7,64-bit,12.0,SmartCache
+Core,Mobile,594.0,4,8.0,3.1,57.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Core,Desktop,1059.0,6,12.0,3.6,130.0,15 MB SmartCache,22,64.0,4.0,59.7,64-bit,15.0,SmartCache
+Core,Desktop,392.5,6,12.0,3.3,140.0,15 MB SmartCache,22,64.0,4.0,68.0,64-bit,15.0,SmartCache
+Core,Desktop,588.5,6,12.0,3.5,140.0,15 MB SmartCache,22,64.0,4.0,68.0,64-bit,15.0,SmartCache
+Core,Desktop,1029.0,8,16.0,3.0,140.0,20 MB SmartCache,22,64.0,4.0,68.0,64-bit,20.0,SmartCache
+Core,Desktop,437.5,6,12.0,3.4,140.0,15 MB,14,128.0,4.0,68.0,64-bit,15.0,Normal
+Core,Desktop,622.5,6,12.0,3.6,140.0,15 MB,14,128.0,4.0,68.0,64-bit,15.0,Normal
+Core,Desktop,1099.0,8,16.0,3.2,140.0,20 MB,14,128.0,4.0,68.0,64-bit,20.0,Normal
+Core,Desktop,1733.0,10,20.0,3.0,140.0,25 MB,14,128.0,4.0,68.0,64-bit,25.0,Normal
+Core,Desktop,242.5,4,4.0,4.0,112.0,6 MB,14,64.0,2.0,25.6,64-bit,6.0,Normal
+Core,Desktop,344.5,4,8.0,4.3,112.0,8 MB,14,64.0,2.0,25.6,64-bit,8.0,Normal
+Core,Desktop,386.0,6,12.0,3.5,140.0,8.25 MB L3,14,128.0,4.0,68.0,64-bit,8.25,L3
+Core,Desktop,994.0,10,20.0,3.3,140.0,13.75 MB L3,14,128.0,4.0,68.0,64-bit,13.75,L3
+Core,Desktop,594.0,8,16.0,3.6,140.0,11 MB L3,14,128.0,4.0,68.0,64-bit,11.0,L3
+Core,Desktop,1194.0,12,24.0,2.9,140.0,16.5 MB L3,14,128.0,4.0,68.0,64-bit,16.5,L3
+Core,Desktop,1194.0,14,28.0,3.1,165.0,19.25 MB,14,128.0,4.0,68.0,64-bit,19.25,Normal
+Core,Desktop,1194.0,16,32.0,2.8,165.0,22 MB,14,128.0,4.0,68.0,64-bit,22.0,Normal
+Core,Desktop,1194.0,18,36.0,2.6,165.0,24.75 MB,14,128.0,4.0,68.0,64-bit,24.75,Normal
+Core,Mobile,409.0,4,8.0,1.9,15.0,8 MB SmartCache,14,32.0,2.0,34.1,64-bit,8.0,SmartCache
+Core,Mobile,297.0,4,8.0,1.7,15.0,6 MB SmartCache,14,32.0,2.0,34.1,64-bit,6.0,SmartCache
+Core,Mobile,393.0,2,4.0,2.7,15.0,4 MB SmartCache,14,32.0,2.0,34.1,64-bit,4.0,SmartCache
+Core,Mobile,415.0,2,4.0,2.4,15.0,4 MB,14,32.0,2.0,34.1,64-bit,4.0,Normal
+Core,Mobile,415.0,2,4.0,3.5,28.0,4 MB,14,32.0,2.0,34.1,64-bit,4.0,Normal
+Core,Mobile,393.0,2,4.0,2.8,15.0,4 MB SmartCache,14,32.0,2.0,34.1,64-bit,4.0,SmartCache
+Core,Mobile,415.0,2,4.0,2.5,15.0,4 MB,14,32.0,2.0,34.1,64-bit,4.0,Normal
+Core,Desktop,307.5,4,8.0,2.9,35.0,8 MB SmartCache,14,64.0,2.0,25.6,64-bit,8.0,SmartCache
+Core,Desktop,344.5,4,8.0,4.2,91.0,8 MB SmartCache,14,64.0,2.0,25.6,64-bit,8.0,SmartCache
+Core,Desktop,307.5,4,8.0,3.6,65.0,8 MB SmartCache,14,64.0,2.0,25.6,64-bit,8.0,SmartCache
+Core,Mobile,378.0,4,8.0,2.8,45.0,6 MB,14,64.0,2.0,34.1,64-bit,6.0,Normal
+Core,Embedded,378.0,4,8.0,3.0,45.0,8 MB,14,64.0,2.0,34.1,64-bit,8.0,Normal
+Core,Mobile,378.0,4,8.0,2.9,45.0,8 MB,14,64.0,2.0,34.1,64-bit,8.0,Normal
+Core,Mobile,378.0,4,8.0,2.9,45.0,8 MB,14,64.0,2.0,34.1,64-bit,8.0,Normal
+Core,Mobile,568.0,4,8.0,3.1,45.0,8 MB,14,64.0,2.0,34.1,64-bit,8.0,Normal
+Quark,Embedded,12.85,1,1.0,0.4,2.2,16 KB,32,2.0,1.0,1.6,32-bit,0.015625,Normal
+Atom,Mobile,19.0,1,2.0,3.1,45.0,512 KB SmartCache,32,1.0,2.0,6.4,32-bit,0.5,SmartCache
+Atom,Embedded,19.0,1,2.0,0.6,3.3,512 KB L2,45,2.0,1.0,5.85,32-bit,0.5,L2
+Atom,Mobile,19.0,1,2.0,3.1,45.0,512 KB SmartCache,32,2.0,2.0,6.4,32-bit,0.5,SmartCache
+Atom,Mobile,37.0,4,4.0,1.6,45.0,2 MB,14,8.0,2.0,25.6,64-bit,2.0,Normal
+Atom,Mobile,42.0,2,4.0,1.6,3.5,1 MB L2,32,2.44,1.0,5.85,64-bit,1.0,L2
+Atom,Embedded,31.0,2,2.0,1.33,3.0,1 MB L2,22,8.0,1.0,5.85,64-bit,1.0,L2
+Atom,Desktop,42.0,2,2.0,1.86,10.0,1 MB L2,32,4.0,1.0,6.4,64-bit,1.0,L2
+Atom,Embedded,39.0,2,2.0,1.5,7.0,1 MB,22,16.0,1.0,5.85,64-bit,1.0,Normal
+Atom,Server,43.0,2,2.0,1.7,6.0,1 MB,22,16.0,1.0,10.7,64-bit,1.0,Normal
+Atom,Embedded,64.0,4,4.0,1.4,10.0,2 MB,22,32.0,2.0,25.6,64-bit,2.0,Normal
+Atom,Server,70.0,4,4.0,1.7,9.0,2 MB,22,32.0,2.0,21.3,64-bit,2.0,Normal
+Atom,Server,86.0,4,4.0,2.4,14.0,2 MB,22,64.0,2.0,25.6,64-bit,2.0,Normal
+Atom,Server,150.0,8,8.0,1.7,12.0,4 MB,22,32.0,2.0,25.6,64-bit,4.0,Normal
+Atom,Server,171.0,8,8.0,2.4,20.0,4 MB,22,64.0,2.0,25.6,64-bit,4.0,Normal
+Atom,Embedded,60.0,2,2.0,1.25,6.0,1 MB,22,16.0,1.0,5.85,64-bit,1.0,Normal
+Atom,Embedded,60.0,2,2.0,1.7,7.0,1 MB,22,16.0,1.0,5.85,64-bit,1.0,Normal
+Atom,Embedded,60.0,2,2.0,1.7,7.0,1 MB,22,16.0,1.0,5.85,64-bit,1.0,Normal
+Atom,Embedded,98.0,4,4.0,1.25,9.5,2 MB,22,32.0,2.0,25.6,64-bit,2.0,Normal
+Atom,Embedded,91.0,4,4.0,1.7,13.0,2 MB,22,32.0,2.0,25.6,64-bit,2.0,Normal
+Atom,Embedded,104.0,4,4.0,2.4,15.0,2 MB,22,64.0,2.0,25.6,64-bit,2.0,Normal
+Atom,Embedded,104.0,4,4.0,2.4,15.0,2 MB,22,64.0,2.0,25.6,64-bit,2.0,Normal
+Atom,Embedded,182.0,8,8.0,2.0,18.0,4 MB,22,32.0,2.0,25.6,64-bit,4.0,Normal
+Atom,Embedded,208.0,8,8.0,2.4,20.0,4 MB,22,64.0,2.0,25.6,64-bit,4.0,Normal
+Atom,Embedded,208.0,8,8.0,2.4,20.0,4 MB,22,64.0,2.0,25.6,64-bit,4.0,Normal
+Atom,Server,449.0,16,16.0,2.0,31.0,16 MB,14,256.0,2.0,25.6,64-bit,16.0,Normal
+Atom,Server,434.0,16,16.0,2.1,32.0,16 MB,14,256.0,2.0,25.6,64-bit,16.0,Normal
+Atom,Server,389.0,16,16.0,1.7,24.0,16 MB,14,256.0,2.0,25.6,64-bit,16.0,Normal
+Atom,Server,289.0,12,12.0,1.9,21.5,12 MB,14,256.0,2.0,25.6,64-bit,12.0,Normal
+Atom,Server,332.0,12,12.0,2.0,25.0,12 MB,14,256.0,2.0,25.6,64-bit,12.0,Normal
+Atom,Server,323.0,12,12.0,2.1,25.0,12 MB,14,256.0,2.0,25.6,64-bit,12.0,Normal
+Atom,Server,369.0,12,12.0,2.0,25.0,12 MB,14,256.0,2.0,25.6,64-bit,12.0,Normal
+Atom,Server,193.0,8,8.0,2.2,25.0,16 MB,14,256.0,2.0,25.6,64-bit,16.0,Normal
+Atom,Server,171.0,8,8.0,2.2,21.0,16 MB,14,256.0,2.0,25.6,64-bit,16.0,Normal
+Atom,Server,209.0,8,8.0,1.7,17.0,16 MB,14,256.0,2.0,25.6,64-bit,16.0,Normal
+Atom,Server,86.0,4,4.0,2.2,16.0,8 MB,14,256.0,2.0,25.6,64-bit,8.0,Normal
+Atom,Server,75.0,4,4.0,2.1,15.0,8 MB,14,256.0,2.0,25.6,64-bit,8.0,Normal
+Atom,Server,86.0,4,4.0,1.6,11.5,8 MB,14,256.0,2.0,25.6,64-bit,8.0,Normal
+Atom,Server,27.0,2,2.0,1.5,9.0,4 MB,14,128.0,1.0,5.85,64-bit,4.0,Normal
+Atom,Server,32.0,2,2.0,1.6,9.5,4 MB,14,128.0,1.0,5.85,64-bit,4.0,Normal
+Atom,Desktop,47.0,2,4.0,1.86,10.0,1 MB L2,32,4.0,1.0,6.4,64-bit,1.0,L2
+Atom,Desktop,47.0,2,4.0,2.13,10.0,1 MB L2,32,4.0,1.0,6.4,64-bit,1.0,L2
+Atom,Embedded,31.0,1,1.0,1.46,5.0,512 KB L2,22,8.0,1.0,5.85,64-bit,0.5,L2
+Atom,Embedded,34.0,2,2.0,1.33,6.0,1 MB L2,22,8.0,1.0,5.85,64-bit,1.0,L2
+Atom,Embedded,37.0,2,2.0,1.46,7.0,1 MB L2,22,8.0,2.0,25.6,64-bit,1.0,L2
+Atom,Embedded,41.0,2,2.0,1.75,8.0,1 MB L2,22,8.0,2.0,25.6,64-bit,1.0,L2
+Atom,Embedded,52.0,4,4.0,1.91,10.0,2 MB L2,22,8.0,2.0,25.6,64-bit,2.0,L2
+Atom,Mobile,47.0,2,4.0,1.86,6.5,1 MB L2,32,4.88,1.0,5.85,64-bit,1.0,L2
+Atom,Server,54.0,2,4.0,1.6,8.1,1 MB,32,8.0,1.0,10.6,64-bit,1.0,Normal
+Atom,Server,64.0,2,4.0,1.6,6.1,1 MB,32,8.0,1.0,10.6,64-bit,1.0,Normal
+Atom,Server,64.0,2,4.0,2.0,8.5,1 MB,32,8.0,1.0,10.6,64-bit,1.0,Normal
+Atom,Server,80.0,2,4.0,1.6,11.7,1 MB,32,8.0,1.0,5.85,64-bit,1.0,Normal
+Atom,Server,103.0,2,4.0,1.6,13.1,1 MB,32,8.0,1.0,5.85,64-bit,1.0,Normal
+Atom,Server,120.0,2,4.0,2.0,14.1,1 MB,32,8.0,1.0,5.85,64-bit,1.0,Normal
+Atom,Mobile,120.0,2,2.0,1.0,6.5,512 KB,28,1.0,1.0,3.2,64-bit,0.5,Normal
+Atom,Mobile,120.0,4,4.0,1.0,6.5,1 MB,28,2.0,1.0,4.2,64-bit,1.0,Normal
+Atom,Mobile,120.0,4,4.0,1.0,6.5,1 MB,28,2.0,1.0,4.2,64-bit,1.0,Normal
+Atom,Mobile,120.0,4,4.0,1.0,6.5,1 MB,28,2.0,1.0,4.2,64-bit,1.0,Normal
+Atom,Mobile,120.0,4,4.0,1.0,6.5,1 MB,28,2.0,1.0,4.2,64-bit,1.0,Normal
+Atom,Mobile,120.0,4,4.0,1.0,6.5,1 MB L2,28,2.0,1.0,4.2,64-bit,1.0,L2
+Atom,Mobile,120.0,4,4.0,1.0,6.5,1 MB L2,28,2.0,1.0,4.2,64-bit,1.0,L2
+Atom,Mobile,120.0,4,4.0,1.2,6.5,1 MB,28,2.0,1.0,4.2,64-bit,1.0,Normal
+Atom,Mobile,120.0,4,4.0,1.2,6.5,1 MB,28,2.0,1.0,4.2,64-bit,1.0,Normal
+Atom,Embedded,39.0,4,4.0,1.04,5.0,2 MB,14,8.0,2.0,25.6,64-bit,2.0,Normal
+Atom,Mobile,21.0,4,4.0,1.44,6.5,2 MB,14,2.0,1.0,12.8,64-bit,2.0,Normal
+Atom,Mobile,21.0,4,4.0,1.44,6.5,2 MB L2,14,2.0,1.0,12.8,64-bit,2.0,L2
+Atom,Mobile,21.0,4,4.0,1.44,6.5,2 MB,14,2.0,1.0,12.8,64-bit,2.0,Normal
+Atom,Mobile,27.0,4,4.0,1.44,6.5,2 MB,14,8.0,2.0,25.6,64-bit,2.0,Normal
+Atom,Mobile,27.0,4,4.0,1.44,6.5,2 MB,14,8.0,2.0,25.6,64-bit,2.0,Normal
+Atom,Embedded,27.0,2,2.0,1.3,6.5,2 MB L2,14,8.0,4.0,34.1,64-bit,2.0,L2
+Atom,Embedded,27.0,4,4.0,1.6,9.5,2 MB L2,14,8.0,4.0,34.1,64-bit,2.0,L2
+Atom,Mobile,37.0,4,4.0,1.6,6.5,2 MB,14,8.0,2.0,25.6,64-bit,2.0,Normal
+Atom,Embedded,37.0,4,4.0,1.6,12.0,2 MB L2,14,8.0,4.0,38.4,64-bit,2.0,L2
+Atom,Mobile,37.0,1,2.0,1.6,6.5,512 KB SmartCache,32,2.0,2.0,6.4,32-bit,0.5,SmartCache
+Atom,Mobile,37.0,2,4.0,1.2,6.5,1 MB SmartCache,32,2.0,2.0,8.5,32-bit,1.0,SmartCache
+Atom,Mobile,37.0,2,4.0,1.2,6.5,1 MB SmartCache,32,2.0,2.0,8.5,32-bit,1.0,SmartCache
+Atom,Mobile,22.0,2,4.0,1.2,6.5,1 MB SmartCache,32,2.0,2.0,8.5,32-bit,1.0,SmartCache
+Atom,Mobile,22.0,2,4.0,1.8,6.5,1 MB L2,32,2.4,2.0,6.4,32-bit,1.0,L2
+Atom,Mobile,22.0,2,2.0,1.8,6.5,1 MB SmartCache,22,4.0,2.0,8.5,64-bit,1.0,SmartCache
+Atom,Mobile,22.0,2,2.0,1.8,6.5,1 MB SmartCache,22,4.0,2.0,8.5,64-bit,1.0,SmartCache
+Atom,Mobile,22.0,4,4.0,1.8,6.5,2 MB,22,4.0,2.0,12.8,64-bit,2.0,Normal
+Atom,Mobile,22.0,4,4.0,1.8,6.5,2 MB,22,4.0,2.0,12.8,64-bit,2.0,Normal
+Atom,Mobile,22.0,4,4.0,1.8,6.5,2 MB,22,4.0,2.0,12.8,64-bit,2.0,Normal
+Atom,Mobile,22.0,4,4.0,1.8,6.5,2 MB,22,4.0,2.0,12.8,64-bit,2.0,Normal
+Atom,Mobile,22.0,4,4.0,1.8,6.5,2 MB,22,4.0,2.0,12.8,64-bit,2.0,Normal
+Atom,Mobile,21.0,4,4.0,1.33,6.5,2 MB L2,22,1.0,1.0,5.3,64-bit,2.0,L2
+Atom,Mobile,21.0,4,4.0,1.33,6.5,2 MB L2,22,2.0,1.0,10.6,64-bit,2.0,L2
+Atom,Mobile,18.0,4,4.0,1.33,6.5,2 MB L2,22,2.0,1.0,10.6,64-bit,2.0,L2
+Atom,Mobile,17.0,4,4.0,1.33,6.5,2 MB L2,22,1.0,1.0,5.3,64-bit,2.0,L2
+Atom,Mobile,20.0,4,4.0,1.33,6.5,2 MB L2,22,2.0,1.0,10.6,64-bit,2.0,L2
+Atom,Mobile,20.0,4,4.0,1.33,6.5,2 MB L2,22,1.0,1.0,5.3,64-bit,2.0,L2
+Atom,Mobile,20.0,4,4.0,1.33,6.5,2 MB L2,22,4.0,2.0,17.1,64-bit,2.0,L2
+Atom,Mobile,20.0,4,4.0,1.33,6.5,2 MB L2,22,2.0,1.0,10.6,64-bit,2.0,L2
+Atom,Mobile,30.0,4,4.0,1.33,6.5,2 MB L2,22,4.0,2.0,17.1,64-bit,2.0,L2
+Atom,Mobile,30.0,4,4.0,1.33,6.5,2 MB L2,22,2.0,1.0,10.6,64-bit,2.0,L2
+Atom,Mobile,30.0,4,4.0,1.46,6.5,2 MB L2,22,4.0,2.0,17.1,64-bit,2.0,L2
+Atom,Mobile,35.0,4,4.0,1.46,6.5,2 MB L2,22,4.0,2.0,17.1,64-bit,2.0,L2
+Atom,Mobile,37.0,4,4.0,1.5,6.5,2 MB L2,22,2.0,1.0,10.6,64-bit,2.0,L2
+Atom,Mobile,37.0,4,4.0,1.49,6.5,2 MB L2,22,2.0,1.0,10.6,64-bit,2.0,L2
+Atom,Mobile,37.0,4,4.0,1.49,6.5,2 MB L2,22,4.0,2.0,21.3,64-bit,2.0,L2
+Atom,Mobile,40.0,4,4.0,1.59,6.5,2 MB L2,22,4.0,2.0,17.1,64-bit,2.0,L2
+Atom,Embedded,22.0,1,2.0,0.6,3.3,512 KB L2,45,2.0,1.0,5.85,32-bit,0.5,L2
+Atom,Embedded,29.0,1,2.0,1.0,3.6,512 KB L2,45,2.0,1.0,5.85,32-bit,0.5,L2
+Atom,Mobile,29.0,1,2.0,1.2,1.3,512 KB SmartCache,45,1.0,1.0,1.6,32-bit,0.5,SmartCache
+Atom,Embedded,37.0,1,2.0,1.0,3.6,512 KB L2,45,2.0,1.0,5.85,32-bit,0.5,L2
+Atom,Embedded,27.0,1,2.0,1.0,7.0,512 KB L2,45,2.93,1.0,5.85,32-bit,0.5,L2
+Atom,Embedded,27.0,1,2.0,1.0,7.0,512 KB L2,45,2.93,1.0,5.85,32-bit,0.5,L2
+Atom,Embedded,54.0,1,2.0,1.3,3.6,512 KB L2,45,2.0,1.0,5.85,32-bit,0.5,L2
+Atom,Mobile,54.0,1,2.0,1.6,2.2,512 KB SmartCache,45,2.0,1.0,3.2,32-bit,0.5,SmartCache
+Atom,Embedded,64.0,1,2.0,1.3,3.6,512 KB L2,45,2.0,1.0,5.85,32-bit,0.5,L2
+Atom,Embedded,65.0,1,2.0,1.3,7.0,512 KB L2,45,2.93,1.0,5.85,32-bit,0.5,L2
+Atom,Mobile,65.0,1,2.0,1.9,2.2,512 KB SmartCache,45,2.0,1.0,3.2,32-bit,0.5,SmartCache
+Atom,Mobile,64.0,1,2.0,1.66,5.5,512 KB L2,45,2.0,1.0,5.85,64-bit,0.5,L2
+Atom,Mobile,65.0,1,2.0,1.2,3.0,512 KB L2,45,2.93,1.0,5.85,32-bit,0.5,L2
+Atom,Embedded,65.0,1,2.0,1.3,7.0,512 KB L2,45,2.93,1.0,5.85,32-bit,0.5,L2
+Atom,Mobile,64.0,1,2.0,1.66,6.5,512 KB L2,45,2.0,1.0,5.85,64-bit,0.5,L2
+Atom,Desktop,43.0,1,2.0,1.66,10.0,512 KB L2,45,4.0,1.0,6.4,64-bit,0.5,L2
+Atom,Desktop,63.0,2,4.0,1.66,13.0,1 MB L2,45,4.0,1.0,6.4,64-bit,1.0,L2
+Atom,Mobile,63.0,1,2.0,1.5,3.0,512 KB,45,2.93,1.0,5.85,32-bit,0.5,Normal
+Atom,Embedded,74.0,1,2.0,1.6,4.5,512 KB L2,45,2.0,1.0,5.85,32-bit,0.5,L2
+Atom,Mobile,74.0,2,4.0,1.5,8.5,1 MB L2,45,2.0,1.0,5.85,64-bit,1.0,L2
+Atom,Mobile,74.0,1,2.0,1.83,6.5,512 KB L2,45,2.0,1.0,5.85,64-bit,0.5,L2
+Atom,Mobile,32.0,2,4.0,1.66,8.5,1 MB L2,45,2.0,1.0,5.85,64-bit,1.0,L2
+Atom,Embedded,85.0,1,2.0,1.6,4.5,512 KB L2,45,2.0,1.0,5.85,32-bit,0.5,L2
+Atom,Mobile,85.0,1,2.0,1.83,6.5,512 KB L2,45,2.0,1.0,5.85,64-bit,0.5,L2
+Atom,Desktop,63.0,2,4.0,1.8,13.0,1 MB L2,45,4.0,1.0,6.4,64-bit,1.0,L2
+Atom,Desktop,42.0,1,2.0,1.8,10.0,512 KB L2,45,4.0,1.0,6.4,64-bit,0.5,L2
+Quark,Embedded,13.39,1,1.0,0.4,2.2,16 KB,32,2.0,1.0,1.6,32-bit,0.015625,Normal
+Quark,Embedded,10.7,1,1.0,0.4,2.2,16 KB,32,2.0,1.0,1.6,32-bit,0.015625,Normal
+Quark,Embedded,11.23,1,1.0,0.4,2.2,16 KB,32,2.0,1.0,1.6,32-bit,0.015625,Normal
+Quark,Embedded,12.31,1,1.0,0.4,2.2,16 KB,32,2.0,1.0,1.6,32-bit,0.015625,Normal
+Quark,Embedded,10.16,1,1.0,0.4,2.2,16 KB,32,2.0,1.0,1.6,32-bit,0.015625,Normal
+Quark,Embedded,11.77,1,1.0,0.4,2.2,16 KB,32,2.0,1.0,1.6,32-bit,0.015625,Normal
+Quark,Embedded,9.62,1,1.0,0.4,2.2,16 KB,32,2.0,1.0,1.6,32-bit,0.015625,Normal
+Xeon,Server,3368.0,72,144.0,1.5,260.0,36 MB L2,14,384.0,6.0,115.2,64-bit,36.0,L2
+Xeon,Server,3368.0,57,114.0,1.1,300.0,28.5 MB L2,22,6.0,12.0,240.0,64-bit,28.5,L2
+Xeon,Server,3368.0,57,114.0,1.1,300.0,28.5 MB L2,22,6.0,12.0,240.0,64-bit,28.5,L2
+Xeon,Server,3368.0,4,8.0,3.6,95.0,8 MB SmartCache,32,32.0,2.0,21.0,64-bit,8.0,SmartCache
+Xeon,Server,192.0,4,8.0,1.6,35.0,6 MB,14,128.0,2.0,25.6,64-bit,6.0,Normal
+Legacy,Server,191.5,4,4.0,1.6,80.0,4 MB SmartCache,32,288.0,3.0,25.6,64-bit,4.0,SmartCache
+Xeon,Embedded,389.0,4,8.0,1.0,25.0,6 MB L3,32,32.0,2.0,25.6,64-bit,6.0,L3
+Xeon,Server,198.0,4,4.0,3.1,80.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Embedded,393.0,4,8.0,1.8,47.0,6 MB SmartCache,14,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Xeon,Server,198.0,4,4.0,3.0,80.0,8 MB SmartCache,14,64.0,2.0,34.1,64-bit,8.0,SmartCache
+Xeon,Server,198.0,4,4.0,3.0,72.0,8 MB,14,64.0,2.0,37.5,64-bit,8.0,Normal
+Xeon,Server,2059.0,8,16.0,2.9,135.0,20 MB SmartCache,32,384.0,4.0,51.2,64-bit,20.0,SmartCache
+Xeon,Server,2616.0,12,24.0,2.7,130.0,30 MB SmartCache,22,768.0,4.0,59.7,64-bit,30.0,SmartCache
+Xeon,Server,2338.0,12,24.0,2.4,115.0,30 MB SmartCache,22,768.0,4.0,59.7,64-bit,30.0,SmartCache
+Xeon,Server,295.5,4,8.0,3.5,140.0,10 MB,14,1576.96,4.0,76.8,64-bit,10.0,Normal
+Xeon,Server,406.0,4,8.0,3.7,140.0,10 MB,14,1576.96,4.0,76.8,64-bit,10.0,Normal
+Xeon,Server,619.0,6,12.0,3.6,140.0,15 MB,14,1576.96,4.0,76.8,64-bit,15.0,Normal
+Xeon,Server,1113.0,8,16.0,3.2,140.0,20 MB,14,1576.96,4.0,76.8,64-bit,20.0,Normal
+Xeon,Server,1723.0,8,16.0,3.4,140.0,20 MB,14,1576.96,4.0,76.8,64-bit,20.0,Normal
+Xeon,Server,213.0,6,6.0,1.7,85.0,15 MB SmartCache,14,1576.96,4.0,59.7,64-bit,15.0,SmartCache
+Xeon,Embedded,363.0,8,16.0,1.6,50.0,20 MB SmartCache,14,1576.96,4.0,59.7,64-bit,20.0,SmartCache
+Xeon,Server,308.0,8,8.0,1.7,85.0,20 MB SmartCache,14,1576.96,4.0,59.7,64-bit,20.0,SmartCache
+Xeon,Embedded,779.0,10,20.0,2.2,75.0,25 MB SmartCache,14,1576.96,4.0,68.3,64-bit,25.0,SmartCache
+Xeon,Server,419.5,8,16.0,2.1,85.0,20 MB SmartCache,14,1576.96,4.0,68.3,64-bit,20.0,SmartCache
+Xeon,Server,444.0,4,8.0,2.6,85.0,10 MB SmartCache,14,1576.96,4.0,68.3,64-bit,10.0,SmartCache
+Xeon,Embedded,1364.0,12,24.0,1.9,75.0,30 MB SmartCache,14,1576.96,4.0,68.3,64-bit,30.0,SmartCache
+Xeon,Server,612.0,10,20.0,1.8,55.0,25 MB SmartCache,14,1576.96,4.0,68.3,64-bit,25.0,SmartCache
+Xeon,Server,669.0,10,20.0,2.2,85.0,25 MB SmartCache,14,1576.96,4.0,68.3,64-bit,25.0,SmartCache
+Xeon,Server,996.0,4,8.0,3.5,135.0,15 MB SmartCache,14,1576.96,4.0,76.8,64-bit,15.0,SmartCache
+Xeon,Server,939.0,10,20.0,2.4,90.0,25 MB SmartCache,14,1576.96,4.0,68.3,64-bit,25.0,SmartCache
+Xeon,Server,1552.0,6,12.0,3.4,135.0,20 MB SmartCache,14,1576.96,4.0,76.8,64-bit,20.0,SmartCache
+Xeon,Embedded,1544.0,14,28.0,1.8,75.0,35 MB SmartCache,14,1576.96,4.0,76.8,64-bit,35.0,SmartCache
+Xeon,Server,1329.0,14,28.0,1.7,65.0,35 MB SmartCache,14,1576.96,4.0,76.8,64-bit,35.0,SmartCache
+Xeon,Server,1168.5,12,24.0,2.2,105.0,30 MB SmartCache,14,1576.96,4.0,76.8,64-bit,30.0,SmartCache
+Xeon,Server,2057.0,8,16.0,3.2,135.0,25 MB SmartCache,14,1576.96,4.0,76.8,64-bit,25.0,SmartCache
+Xeon,Embedded,1832.0,14,28.0,2.3,105.0,35 MB SmartCache,14,1576.96,4.0,76.8,64-bit,35.0,SmartCache
+Xeon,Server,1747.0,14,28.0,2.4,120.0,35 MB SmartCache,14,1576.96,4.0,76.8,64-bit,35.0,SmartCache
+Xeon,Server,1846.0,16,32.0,2.1,120.0,40 MB SmartCache,14,1576.96,4.0,76.8,64-bit,40.0,SmartCache
+Xeon,Server,2143.0,12,24.0,3.0,160.0,30 MB SmartCache,14,1576.96,4.0,76.8,64-bit,30.0,SmartCache
+Xeon,Server,2092.0,14,28.0,2.6,135.0,35 MB SmartCache,14,1576.96,4.0,76.8,64-bit,35.0,SmartCache
+Xeon,Server,2426.0,18,36.0,2.1,120.0,45 MB SmartCache,14,1576.96,4.0,76.8,64-bit,45.0,SmartCache
+Xeon,Server,2891.0,16,32.0,2.6,145.0,40 MB SmartCache,14,1576.96,4.0,76.8,64-bit,40.0,SmartCache
+Xeon,Server,2702.0,18,36.0,2.3,145.0,45 MB SmartCache,14,1576.96,4.0,76.8,64-bit,45.0,SmartCache
+Xeon,Server,3226.0,20,40.0,2.2,135.0,50 MB SmartCache,14,1576.96,4.0,76.8,64-bit,50.0,SmartCache
+Xeon,Embedded,4560.0,22,44.0,2.2,145.0,55 MB,14,1576.96,4.0,76.8,64-bit,55.0,Normal
+Xeon,Server,4115.0,22,44.0,2.2,145.0,55 MB SmartCache,14,1576.96,4.0,76.8,64-bit,55.0,SmartCache
+Xeon,Server,4938.0,22,44.0,2.4,145.0,55 MB,14,1576.96,4.0,76.8,64-bit,55.0,Normal
+Xeon,Server,1219.0,10,20.0,1.8,105.0,25 MB,14,1576.96,4.0,68.0,64-bit,25.0,Normal
+Xeon,Server,1668.0,10,20.0,2.1,105.0,25 MB,14,1576.96,4.0,68.0,64-bit,25.0,Normal
+Xeon,Server,2225.0,10,10.0,2.6,135.0,25 MB,14,1576.96,4.0,68.0,64-bit,25.0,Normal
+Xeon,Embedded,2535.0,14,28.0,1.8,75.0,35 MB,14,1576.96,4.0,68.0,64-bit,35.0,Normal
+Xeon,Server,2837.0,12,24.0,2.1,105.0,30 MB,14,1576.96,4.0,68.0,64-bit,30.0,Normal
+Xeon,Server,3838.0,14,28.0,2.2,105.0,35 MB,14,1576.96,4.0,68.0,64-bit,35.0,Normal
+Xeon,Server,4616.0,8,16.0,2.5,135.0,30 MB,14,1576.96,4.0,68.0,64-bit,30.0,Normal
+Xeon,Server,4727.0,16,32.0,2.2,120.0,40 MB,14,1576.96,4.0,68.0,64-bit,40.0,Normal
+Xeon,Server,5729.0,18,36.0,2.2,135.0,45 MB,14,1576.96,4.0,68.0,64-bit,45.0,Normal
+Xeon,Server,7007.0,22,44.0,2.2,135.0,55 MB,14,1576.96,4.0,68.0,64-bit,55.0,Normal
+Xeon,Server,215.0,6,6.0,1.6,85.0,15 MB SmartCache,22,768.0,4.0,51.0,64-bit,15.0,SmartCache
+Xeon,Embedded,441.0,6,12.0,2.0,52.0,15 MB SmartCache,22,768.0,4.0,59.0,64-bit,15.0,SmartCache
+Xeon,Server,306.0,6,6.0,1.9,85.0,15 MB SmartCache,22,768.0,4.0,51.0,64-bit,15.0,SmartCache
+Xeon,Embedded,779.0,8,16.0,2.3,75.0,20 MB SmartCache,22,768.0,4.0,59.0,64-bit,20.0,SmartCache
+Xeon,Server,419.5,6,12.0,2.4,85.0,15 MB SmartCache,22,768.0,4.0,59.0,64-bit,15.0,SmartCache
+Xeon,Server,444.0,4,8.0,3.0,105.0,10 MB SmartCache,22,768.0,4.0,59.0,64-bit,10.0,SmartCache
+Xeon,Embedded,1364.0,10,20.0,2.0,75.0,25 MB SmartCache,22,768.0,4.0,59.0,64-bit,25.0,SmartCache
+Xeon,Server,669.0,8,16.0,2.4,85.0,20 MB SmartCache,22,768.0,4.0,59.0,64-bit,20.0,SmartCache
+Xeon,Server,612.0,8,16.0,1.8,55.0,20 MB SmartCache,22,768.0,4.0,59.0,64-bit,20.0,SmartCache
+Xeon,Server,996.0,4,8.0,3.5,135.0,15 MB SmartCache,22,768.0,4.0,68.0,64-bit,15.0,SmartCache
+Xeon,Server,941.5,8,16.0,2.6,90.0,20 MB SmartCache,22,768.0,4.0,59.0,64-bit,20.0,SmartCache
+Xeon,Server,1552.0,6,12.0,3.4,135.0,20 MB SmartCache,22,768.0,4.0,68.0,64-bit,20.0,SmartCache
+Xeon,Server,1168.5,10,20.0,2.3,105.0,25 MB SmartCache,22,768.0,4.0,68.0,64-bit,25.0,SmartCache
+Xeon,Embedded,1544.0,12,24.0,1.8,75.0,30 MB SmartCache,22,768.0,4.0,68.0,64-bit,30.0,SmartCache
+Xeon,Server,1329.0,12,24.0,1.8,65.0,30 MB SmartCache,22,768.0,4.0,68.0,64-bit,30.0,SmartCache
+Xeon,Embedded,1832.0,12,24.0,2.2,105.0,30 MB SmartCache,22,768.0,4.0,68.0,64-bit,30.0,SmartCache
+Xeon,Embedded,1832.0,12,24.0,2.2,105.0,30 MB SmartCache,22,768.0,4.0,68.0,64-bit,30.0,SmartCache
+Xeon,Server,1447.0,10,20.0,2.6,105.0,25 MB SmartCache,22,768.0,4.0,68.0,64-bit,25.0,SmartCache
+Xeon,Server,2057.0,8,16.0,3.2,135.0,20 MB SmartCache,22,768.0,4.0,68.0,64-bit,20.0,SmartCache
+Xeon,Server,1591.0,12,24.0,2.3,120.0,30 MB SmartCache,22,768.0,4.0,68.0,64-bit,30.0,SmartCache
+Xeon,Server,1747.0,12,24.0,2.5,120.0,30 MB SmartCache,22,768.0,4.0,68.0,64-bit,30.0,SmartCache
+Xeon,Server,1846.0,14,28.0,2.0,120.0,35 MB SmartCache,22,768.0,4.0,68.0,64-bit,35.0,SmartCache
+Xeon,Server,1219.0,10,20.0,1.7,105.0,25 MB,22,768.0,4.0,68.0,64-bit,25.0,Normal
+Xeon,Server,1668.0,10,20.0,2.0,105.0,25 MB,22,768.0,4.0,68.0,64-bit,25.0,Normal
+Xeon,Server,2143.0,10,20.0,3.1,160.0,25 MB SmartCache,22,768.0,4.0,68.0,64-bit,25.0,SmartCache
+Xeon,Server,2225.0,10,10.0,2.6,135.0,25 MB,22,768.0,4.0,68.0,64-bit,25.0,Normal
+Xeon,Server,2092.0,12,24.0,2.6,135.0,30 MB SmartCache,22,768.0,4.0,68.0,64-bit,30.0,SmartCache
+Xeon,Server,2859.0,12,24.0,1.9,105.0,30 MB,22,768.0,4.0,68.0,64-bit,30.0,Normal
+Xeon,Server,1723.0,8,16.0,3.2,140.0,20 MB SmartCache,22,768.0,4.0,68.0,64-bit,20.0,SmartCache
+Xeon,Server,2426.0,14,28.0,2.3,120.0,35 MB SmartCache,22,768.0,4.0,68.0,64-bit,35.0,SmartCache
+Xeon,Embedded,2405.0,12,24.0,1.7,105.0,30 MB,22,768.0,4.0,68.0,64-bit,30.0,Normal
+Xeon,Server,1080.0,8,16.0,3.0,140.0,20 MB SmartCache,22,768.0,4.0,68.0,64-bit,20.0,SmartCache
+Xeon,Server,3838.0,12,24.0,2.1,105.0,30 MB,22,768.0,4.0,68.0,64-bit,30.0,Normal
+Xeon,Server,584.5,6,12.0,3.5,140.0,15 MB SmartCache,22,768.0,4.0,68.0,64-bit,15.0,SmartCache
+Xeon,Server,2704.0,14,28.0,2.6,145.0,35 MB SmartCache,22,768.0,4.0,68.0,64-bit,35.0,SmartCache
+Xeon,Server,4616.0,6,12.0,2.9,135.0,30 MB,22,768.0,4.0,68.0,64-bit,30.0,Normal
+Xeon,Embedded,256.0,4,8.0,1.8,45.0,10 MB,22,384.0,3.0,51.2,64-bit,10.0,Normal
+Xeon,Server,372.0,4,8.0,3.7,140.0,10 MB SmartCache,22,768.0,4.0,68.0,64-bit,10.0,SmartCache
+Xeon,Server,372.0,16,32.0,2.3,135.0,40 MB SmartCache,22,768.0,4.0,68.0,64-bit,40.0,SmartCache
+Xeon,Server,4727.0,14,28.0,2.1,120.0,35 MB,22,768.0,4.0,68.0,64-bit,35.0,Normal
+Xeon,Embedded,472.0,6,12.0,2.0,50.0,15 MB,22,384.0,3.0,51.2,64-bit,15.0,Normal
+Xeon,Server,295.5,4,8.0,3.5,140.0,10 MB SmartCache,22,768.0,4.0,68.0,64-bit,10.0,SmartCache
+Xeon,Server,5729.0,16,32.0,2.0,135.0,40 MB,22,768.0,4.0,68.0,64-bit,40.0,Normal
+Xeon,Embedded,811.0,8,16.0,1.8,55.0,20 MB,22,384.0,3.0,51.2,64-bit,20.0,Normal
+Xeon,Server,7007.0,18,36.0,2.1,135.0,45 MB,22,768.0,4.0,68.0,64-bit,45.0,Normal
+Xeon,Embedded,1555.0,10,20.0,1.8,70.0,25 MB,22,384.0,3.0,51.2,64-bit,25.0,Normal
+Xeon,Embedded,608.0,8,16.0,2.0,65.0,20 MB,22,384.0,3.0,51.2,64-bit,20.0,Normal
+Xeon,Server,608.0,18,36.0,2.3,145.0,45 MB SmartCache,22,768.0,4.0,68.0,64-bit,45.0,SmartCache
+Xeon,Server,2059.0,10,20.0,3.0,130.0,25 MB SmartCache,22,768.0,4.0,59.7,64-bit,25.0,SmartCache
+Xeon,Server,1725.0,10,20.0,2.8,115.0,25 MB SmartCache,22,768.0,4.0,59.7,64-bit,25.0,SmartCache
+Xeon,Server,2110.0,8,16.0,3.4,150.0,25 MB SmartCache,22,256.0,4.0,59.7,64-bit,25.0,SmartCache
+Xeon,Server,1554.0,10,20.0,2.5,115.0,25 MB SmartCache,22,768.0,4.0,59.7,64-bit,25.0,SmartCache
+Xeon,Server,2057.0,8,16.0,3.3,130.0,25 MB SmartCache,22,768.0,4.0,59.7,64-bit,25.0,SmartCache
+Xeon,Server,1391.0,10,20.0,2.2,95.0,25 MB SmartCache,22,768.0,4.0,59.7,64-bit,25.0,SmartCache
+Xeon,Server,1219.0,10,20.0,1.7,70.0,25 MB SmartCache,22,768.0,4.0,51.2,64-bit,25.0,SmartCache
+Xeon,Embedded,1750.0,10,20.0,2.4,95.0,25 MB SmartCache,22,768.0,4.0,59.7,64-bit,25.0,SmartCache
+Xeon,Server,1168.5,8,16.0,2.6,95.0,20 MB SmartCache,22,768.0,4.0,59.7,64-bit,20.0,SmartCache
+Xeon,Server,1440.0,10,20.0,2.4,95.0,25 MB SmartCache,22,384.0,3.0,38.4,64-bit,25.0,SmartCache
+Xeon,Embedded,1479.0,10,20.0,1.9,70.0,25 MB SmartCache,22,768.0,4.0,59.7,64-bit,25.0,SmartCache
+Xeon,Server,1219.0,10,20.0,1.7,60.0,25 MB SmartCache,22,384.0,3.0,38.4,64-bit,25.0,SmartCache
+Xeon,Server,1552.0,6,12.0,3.5,130.0,25 MB SmartCache,22,768.0,4.0,59.7,64-bit,25.0,SmartCache
+Xeon,Server,1107.0,8,16.0,2.5,95.0,20 MB SmartCache,22,384.0,3.0,38.4,64-bit,20.0,SmartCache
+Xeon,Server,4394.0,12,24.0,2.4,115.0,30 MB SmartCache,22,768.0,4.0,59.7,64-bit,30.0,SmartCache
+Xeon,Embedded,1424.0,10,20.0,1.8,70.0,25 MB SmartCache,22,384.0,3.0,38.4,64-bit,25.0,SmartCache
+Xeon,Server,887.0,8,16.0,2.0,95.0,20 MB SmartCache,22,768.0,4.0,51.2,64-bit,20.0,SmartCache
+Xeon,Server,996.0,4,8.0,3.5,130.0,15 MB SmartCache,22,768.0,4.0,59.7,64-bit,15.0,SmartCache
+Xeon,Server,3616.0,10,20.0,2.4,95.0,25 MB SmartCache,22,768.0,4.0,59.7,64-bit,25.0,SmartCache
+Xeon,Server,832.0,8,16.0,1.9,95.0,20 MB SmartCache,22,384.0,3.0,38.4,64-bit,20.0,SmartCache
+Xeon,Server,612.0,6,12.0,2.4,60.0,15 MB SmartCache,22,768.0,4.0,51.2,64-bit,15.0,SmartCache
+Xeon,Server,612.0,6,12.0,2.4,60.0,15 MB SmartCache,22,384.0,3.0,38.4,64-bit,15.0,SmartCache
+Xeon,Server,2725.0,10,20.0,2.2,95.0,20 MB SmartCache,22,768.0,4.0,59.7,64-bit,20.0,SmartCache
+Xeon,Server,614.0,6,12.0,2.6,80.0,15 MB SmartCache,22,768.0,4.0,51.2,64-bit,15.0,SmartCache
+Xeon,Server,551.0,6,12.0,2.5,80.0,15 MB SmartCache,22,384.0,3.0,38.4,64-bit,15.0,SmartCache
+Xeon,Server,2108.0,8,8.0,3.3,130.0,16 MB SmartCache,22,768.0,4.0,59.7,64-bit,16.0,SmartCache
+Xeon,Embedded,2405.0,10,20.0,1.9,70.0,25 MB SmartCache,22,768.0,4.0,59.7,64-bit,25.0,SmartCache
+Xeon,Embedded,1216.0,8,16.0,1.9,70.0,20 MB SmartCache,22,768.0,4.0,51.2,64-bit,20.0,SmartCache
+Xeon,Embedded,1013.0,8,16.0,1.8,60.0,20 MB SmartCache,22,384.0,3.0,38.4,64-bit,20.0,SmartCache
+Xeon,Server,408.0,6,12.0,2.1,80.0,15 MB SmartCache,22,768.0,4.0,51.2,64-bit,15.0,SmartCache
+Xeon,Server,406.0,6,12.0,2.2,80.0,15 MB SmartCache,22,384.0,3.0,38.4,64-bit,15.0,SmartCache
+Xeon,Server,1081.5,6,12.0,3.7,130.0,15 MB SmartCache,22,256.0,4.0,59.7,64-bit,15.0,SmartCache
+Xeon,Server,1611.0,8,16.0,2.6,95.0,20 MB SmartCache,22,768.0,4.0,51.2,64-bit,20.0,SmartCache
+Xeon,Embedded,632.0,6,12.0,2.0,50.0,15 MB SmartCache,22,768.0,4.0,42.6,64-bit,15.0,SmartCache
+Xeon,Embedded,607.0,6,12.0,2.0,50.0,15 MB SmartCache,22,384.0,3.0,32.0,64-bit,15.0,SmartCache
+Xeon,Server,583.0,6,12.0,3.5,130.0,12 MB SmartCache,22,256.0,4.0,59.7,64-bit,12.0,SmartCache
+Xeon,Server,1219.0,8,16.0,2.3,95.0,16 MB SmartCache,22,768.0,4.0,51.2,64-bit,16.0,SmartCache
+Xeon,Server,885.0,6,12.0,2.6,95.0,15 MB SmartCache,22,768.0,4.0,42.6,64-bit,15.0,SmartCache
+Xeon,Server,296.5,4,4.0,2.5,80.0,10 MB SmartCache,22,768.0,4.0,42.6,64-bit,10.0,SmartCache
+Xeon,Server,250.0,4,4.0,2.4,80.0,10 MB SmartCache,22,384.0,3.0,32.0,64-bit,10.0,SmartCache
+Xeon,Server,294.0,4,8.0,3.7,130.0,10 MB SmartCache,22,256.0,4.0,59.7,64-bit,10.0,SmartCache
+Xeon,Embedded,494.0,6,12.0,2.2,60.0,15 MB SmartCache,22,384.0,3.0,38.4,64-bit,15.0,SmartCache
+Xeon,Server,202.0,4,4.0,1.8,80.0,10 MB SmartCache,22,768.0,4.0,42.6,64-bit,10.0,SmartCache
+Xeon,Server,192.0,4,4.0,1.8,80.0,10 MB SmartCache,22,384.0,3.0,32.0,64-bit,10.0,SmartCache
+Xeon,Server,551.0,4,8.0,2.2,95.0,10 MB SmartCache,22,768.0,4.0,42.6,64-bit,10.0,SmartCache
+Xeon,Server,1887.5,8,16.0,3.1,150.0,20 MB SmartCache,32,256.0,4.0,51.2,64-bit,20.0,SmartCache
+Xeon,Server,1725.0,8,16.0,2.7,130.0,20 MB SmartCache,32,384.0,4.0,51.2,64-bit,20.0,SmartCache
+Xeon,Server,1554.0,8,16.0,2.6,115.0,20 MB SmartCache,32,384.0,4.0,51.2,64-bit,20.0,SmartCache
+Xeon,Server,1552.0,6,12.0,2.9,130.0,15 MB SmartCache,32,384.0,4.0,51.2,64-bit,15.0,SmartCache
+Xeon,Server,1442.0,8,16.0,2.4,115.0,20 MB SmartCache,32,384.0,4.0,51.2,64-bit,20.0,SmartCache
+Xeon,Server,1331.0,8,16.0,2.2,95.0,20 MB SmartCache,32,384.0,4.0,51.2,64-bit,20.0,SmartCache
+Xeon,Embedded,1479.0,8,16.0,2.1,95.0,20 MB SmartCache,32,384.0,4.0,51.2,64-bit,20.0,SmartCache
+Xeon,Server,1109.5,8,16.0,2.0,95.0,20 MB SmartCache,32,384.0,4.0,51.2,64-bit,20.0,SmartCache
+Xeon,Embedded,1266.0,8,16.0,1.8,70.0,20 MB SmartCache,32,384.0,4.0,68.0,64-bit,20.0,SmartCache
+Xeon,Server,1107.0,8,16.0,1.8,70.0,20 MB SmartCache,32,384.0,4.0,51.2,64-bit,20.0,SmartCache
+Xeon,Server,885.0,4,8.0,3.3,130.0,10 MB SmartCache,32,384.0,4.0,51.2,64-bit,10.0,SmartCache
+Xeon,Server,1442.0,8,16.0,2.3,95.0,20 MB SmartCache,32,384.0,3.0,38.4,64-bit,20.0,SmartCache
+Xeon,Server,1107.0,8,16.0,1.8,70.0,20 MB SmartCache,32,384.0,3.0,38.4,64-bit,20.0,SmartCache
+Xeon,Server,887.0,6,12.0,2.5,95.0,15 MB SmartCache,32,384.0,4.0,42.6,64-bit,15.0,SmartCache
+Xeon,Server,1109.5,8,16.0,2.1,95.0,20 MB SmartCache,32,384.0,3.0,38.4,64-bit,20.0,SmartCache
+Xeon,Server,885.0,2,4.0,3.0,80.0,5 MB SmartCache,32,384.0,4.0,51.2,64-bit,5.0,SmartCache
+Xeon,Embedded,1266.0,8,16.0,1.8,70.0,20 MB SmartCache,32,384.0,3.0,32.0,64-bit,20.0,SmartCache
+Xeon,Server,3618.0,8,16.0,2.6,115.0,20 MB SmartCache,32,384.0,4.0,51.2,64-bit,20.0,SmartCache
+Xeon,Server,662.0,6,12.0,2.0,60.0,15 MB SmartCache,32,384.0,4.0,42.6,64-bit,15.0,SmartCache
+Xeon,Server,3618.0,8,16.0,2.7,130.0,20 MB SmartCache,32,384.0,4.0,51.2,64-bit,20.0,SmartCache
+Xeon,Server,834.5,6,12.0,2.4,95.0,15 MB SmartCache,32,384.0,3.0,32.0,64-bit,15.0,SmartCache
+Xeon,Server,614.0,6,12.0,2.3,95.0,15 MB SmartCache,32,384.0,4.0,42.6,64-bit,15.0,SmartCache
+Xeon,Server,1081.5,6,12.0,3.3,130.0,15 MB SmartCache,32,256.0,4.0,51.2,64-bit,15.0,SmartCache
+Xeon,Server,662.0,6,12.0,2.0,60.0,15 MB SmartCache,32,384.0,3.0,32.0,64-bit,15.0,SmartCache
+Xeon,Server,536.5,6,12.0,2.2,95.0,15 MB SmartCache,32,384.0,3.0,32.0,64-bit,15.0,SmartCache
+Xeon,Server,2727.5,8,16.0,2.4,95.0,20 MB SmartCache,32,384.0,4.0,51.2,64-bit,20.0,SmartCache
+Xeon,Embedded,692.0,6,12.0,1.8,60.0,15 MB SmartCache,32,384.0,3.0,32.0,64-bit,15.0,SmartCache
+Xeon,Server,1613.5,8,16.0,2.2,95.0,16 MB SmartCache,32,384.0,4.0,42.6,64-bit,16.0,SmartCache
+Xeon,Server,583.0,6,12.0,3.2,130.0,12 MB SmartCache,32,256.0,4.0,51.2,64-bit,12.0,SmartCache
+Xeon,Server,385.0,6,12.0,2.0,95.0,15 MB SmartCache,32,384.0,4.0,42.6,64-bit,15.0,SmartCache
+Xeon,Server,389.0,6,12.0,1.9,95.0,15 MB SmartCache,32,384.0,3.0,32.0,64-bit,15.0,SmartCache
+Xeon,Server,1611.0,6,6.0,2.9,130.0,15 MB SmartCache,32,384.0,4.0,51.2,64-bit,15.0,SmartCache
+Xeon,Embedded,428.0,4,8.0,2.0,50.0,10 MB SmartCache,32,384.0,3.0,32.0,64-bit,10.0,SmartCache
+Xeon,Server,294.0,4,8.0,3.6,130.0,10 MB SmartCache,32,375.0,4.0,51.2,64-bit,10.0,SmartCache
+Xeon,Server,296.5,4,4.0,2.4,80.0,10 MB SmartCache,32,384.0,4.0,34.1,64-bit,10.0,SmartCache
+Xeon,Server,1221.0,6,12.0,2.4,95.0,15 MB SmartCache,32,384.0,4.0,42.6,64-bit,15.0,SmartCache
+Xeon,Server,250.5,4,4.0,2.2,80.0,10 MB SmartCache,32,384.0,3.0,25.0,64-bit,10.0,SmartCache
+Xeon,Server,887.0,6,12.0,2.2,95.0,12 MB SmartCache,32,384.0,4.0,34.1,64-bit,12.0,SmartCache
+Xeon,Server,191.5,4,4.0,1.8,80.0,10 MB SmartCache,32,384.0,3.0,25.0,64-bit,10.0,SmartCache
+Xeon,Server,553.0,4,8.0,2.0,95.0,10 MB SmartCache,32,384.0,4.0,34.1,64-bit,10.0,SmartCache
+Xeon,Server,202.5,4,4.0,1.8,80.0,10 MB SmartCache,32,384.0,4.0,34.1,64-bit,10.0,SmartCache
+Xeon,Server,218.5,4,4.0,3.3,73.0,8 MB,14,64.0,2.0,37.5,64-bit,8.0,Normal
+Xeon,Server,255.5,4,8.0,3.5,72.0,8 MB,14,64.0,2.0,37.5,64-bit,8.0,Normal
+Xeon,Server,277.0,4,8.0,3.7,72.0,8 MB,14,64.0,2.0,37.5,64-bit,8.0,Normal
+Xeon,Server,289.0,4,8.0,3.7,73.0,8 MB,14,64.0,2.0,37.5,64-bit,8.0,Normal
+Xeon,Server,333.5,4,8.0,3.8,72.0,8 MB,14,64.0,2.0,37.5,64-bit,8.0,Normal
+Xeon,Server,339.0,4,8.0,3.8,73.0,8 MB,14,64.0,2.0,37.5,64-bit,8.0,Normal
+Xeon,Server,383.0,4,8.0,3.9,72.0,8 MB,14,64.0,2.0,37.5,64-bit,8.0,Normal
+Xeon,Server,450.0,4,8.0,4.1,79.0,8 MB,14,64.0,2.0,37.5,64-bit,8.0,Normal
+Xeon,Embedded,450.0,4,4.0,2.1,25.0,6 MB,14,64.0,2.0,34.1,64-bit,6.0,Normal
+Xeon,Embedded,450.0,4,4.0,2.9,45.0,6 MB,14,64.0,2.0,34.1,64-bit,6.0,Normal
+Xeon,Embedded,433.0,4,8.0,2.2,25.0,8 MB,14,64.0,2.0,34.1,64-bit,8.0,Normal
+Xeon,Mobile,434.0,4,8.0,3.0,45.0,8 MB,14,64.0,2.0,34.1,64-bit,8.0,Normal
+Xeon,Mobile,623.0,4,8.0,3.1,45.0,8 MB,14,64.0,2.0,34.1,64-bit,8.0,Normal
+Xeon,Server,218.5,4,4.0,3.3,80.0,8 MB SmartCache,14,64.0,2.0,34.1,64-bit,8.0,SmartCache
+Xeon,Server,255.5,4,8.0,3.4,80.0,8 MB SmartCache,14,64.0,2.0,34.1,64-bit,8.0,SmartCache
+Xeon,Server,277.0,4,8.0,3.5,80.0,8 MB SmartCache,14,64.0,2.0,34.1,64-bit,8.0,SmartCache
+Xeon,Server,250.0,4,4.0,2.0,25.0,8 MB SmartCache,14,64.0,2.0,34.1,64-bit,8.0,SmartCache
+Xeon,Server,278.0,4,8.0,2.1,25.0,8 MB SmartCache,14,64.0,2.0,34.1,64-bit,8.0,SmartCache
+Xeon,Server,289.0,4,8.0,3.5,80.0,8 MB SmartCache,14,64.0,2.0,34.1,64-bit,8.0,SmartCache
+Xeon,Server,294.0,4,8.0,2.9,45.0,8 MB SmartCache,14,64.0,2.0,34.1,64-bit,8.0,SmartCache
+Xeon,Embedded,377.0,4,8.0,2.4,35.0,8 MB SmartCache,14,64.0,2.0,34.1,64-bit,8.0,SmartCache
+Xeon,Server,333.5,4,8.0,3.6,80.0,8 MB SmartCache,14,64.0,2.0,34.1,64-bit,8.0,SmartCache
+Xeon,Server,344.5,4,8.0,3.6,80.0,8 MB SmartCache,14,64.0,2.0,34.1,64-bit,8.0,SmartCache
+Xeon,Server,612.0,4,8.0,3.7,80.0,8 MB SmartCache,14,64.0,2.0,34.1,64-bit,8.0,SmartCache
+Xeon,Mobile,434.0,4,8.0,2.8,45.0,8 MB SmartCache,14,64.0,2.0,34.1,64-bit,8.0,SmartCache
+Xeon,Embedded,433.0,4,8.0,2.0,25.0,8 MB SmartCache,14,64.0,2.0,34.1,64-bit,8.0,SmartCache
+Xeon,Mobile,489.0,4,8.0,2.8,45.0,8 MB SmartCache,14,64.0,2.0,34.1,64-bit,8.0,SmartCache
+Xeon,Mobile,623.0,4,8.0,2.9,45.0,8 MB SmartCache,14,64.0,2.0,34.1,64-bit,8.0,SmartCache
+Xeon,Mobile,679.0,4,8.0,2.9,45.0,8 MB SmartCache,14,64.0,2.0,34.1,64-bit,8.0,SmartCache
+Xeon,Embedded,396.0,4,8.0,1.9,45.0,8 MB,14,64.0,2.0,25.6,64-bit,8.0,Normal
+Xeon,Server,417.0,4,8.0,2.5,35.0,8 MB,14,64.0,2.0,25.6,64-bit,8.0,Normal
+Xeon,Mobile,1207.0,4,8.0,3.0,45.0,8 MB SmartCache,14,64.0,2.0,34.1,64-bit,8.0,SmartCache
+Xeon,Embedded,449.0,4,8.0,2.0,45.0,8 MB,14,64.0,2.0,25.6,64-bit,8.0,Normal
+Xeon,Server,445.0,4,8.0,3.0,45.0,8 MB,14,64.0,2.0,25.6,64-bit,8.0,Normal
+Xeon,Server,556.0,4,8.0,3.5,65.0,8 MB,14,64.0,2.0,25.6,64-bit,8.0,Normal
+Xeon,Server,417.0,4,8.0,2.3,35.0,6 MB,14,32.0,2.0,29.8,64-bit,6.0,Normal
+Xeon,Embedded,449.0,4,8.0,2.0,47.0,6 MB SmartCache,14,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Xeon,Server,556.0,4,8.0,3.5,95.0,6 MB,14,32.0,2.0,29.8,64-bit,6.0,Normal
+Xeon,Server,445.0,4,8.0,3.4,65.0,6 MB,14,32.0,2.0,29.8,64-bit,6.0,Normal
+Xeon,Server,445.0,2,4.0,1.1,13.0,4 MB SmartCache,22,32.0,2.0,25.6,64-bit,4.0,SmartCache
+Xeon,Server,218.5,4,4.0,3.3,84.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Server,218.5,4,4.0,3.2,84.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Server,245.0,4,8.0,3.3,80.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Server,250.0,4,8.0,1.8,25.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Server,245.0,4,8.0,3.4,80.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Server,267.5,4,8.0,3.4,80.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Server,278.0,4,8.0,2.0,25.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Server,267.5,4,8.0,3.5,80.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Server,281.5,4,8.0,3.4,84.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Server,281.5,4,8.0,3.5,84.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Server,344.5,4,8.0,3.5,84.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Server,294.0,4,8.0,2.5,45.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Server,333.5,4,8.0,3.6,80.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Embedded,377.0,4,8.0,2.3,45.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Server,333.5,4,8.0,3.5,80.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Server,328.0,4,8.0,2.7,45.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Server,612.0,4,8.0,3.6,82.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Server,344.5,4,8.0,3.6,84.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Server,612.0,4,8.0,3.7,82.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Server,662.0,4,8.0,3.6,84.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Server,662.0,4,8.0,3.1,65.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Server,662.0,4,8.0,3.7,84.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Server,774.0,4,8.0,3.2,65.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Embedded,389.0,4,8.0,1.8,25.0,8 MB L3,22,32.0,2.0,25.6,64-bit,8.0,L3
+Xeon,Embedded,545.0,4,8.0,2.5,40.0,8 MB L3,22,32.0,2.0,25.6,64-bit,8.0,L3
+Xeon,Server,189.0,2,4.0,2.3,17.0,3 MB SmartCache,22,32.23,2.0,25.6,64-bit,3.0,SmartCache
+Xeon,Server,196.0,4,4.0,3.1,69.0,8 MB SmartCache,22,32.77,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Server,205.0,4,4.0,3.2,77.0,8 MB SmartCache,22,32.77,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Server,222.5,4,8.0,3.3,69.0,8 MB SmartCache,22,32.77,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Server,255.5,4,8.0,3.4,69.0,8 MB SmartCache,22,32.77,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Server,269.5,4,8.0,3.4,77.0,8 MB SmartCache,22,32.77,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Server,299.5,4,8.0,2.5,45.0,8 MB SmartCache,22,32.77,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Server,333.5,4,8.0,3.5,69.0,8 MB SmartCache,22,32.77,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Server,623.0,4,8.0,3.6,69.0,8 MB SmartCache,22,32.77,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Server,334.5,4,8.0,3.5,77.0,8 MB SmartCache,22,32.77,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Server,334.5,4,8.0,3.7,87.0,8 MB SmartCache,22,32.77,2.0,25.6,64-bit,8.0,SmartCache
+Xeon,Embedded,519.0,4,8.0,2.0,40.0,8 MB L3,22,32.0,2.0,25.6,64-bit,8.0,L3
+Xeon,Server,196.0,4,4.0,3.1,80.0,8 MB SmartCache,32,32.0,2.0,21.0,64-bit,8.0,SmartCache
+Xeon,Server,189.0,2,4.0,2.2,20.0,3 MB SmartCache,32,32.0,2.0,21.0,64-bit,3.0,SmartCache
+Xeon,Server,192.0,4,4.0,3.1,95.0,6 MB SmartCache,32,32.0,2.0,21.0,64-bit,6.0,SmartCache
+Xeon,Server,230.0,4,8.0,3.2,80.0,8 MB SmartCache,32,32.0,2.0,21.0,64-bit,8.0,SmartCache
+Xeon,Server,255.5,4,8.0,3.3,80.0,8 MB SmartCache,32,32.0,2.0,21.0,64-bit,8.0,SmartCache
+Xeon,Server,250.0,4,8.0,3.2,95.0,8 MB SmartCache,32,32.0,2.0,21.0,64-bit,8.0,SmartCache
+Xeon,Server,267.5,4,8.0,3.3,95.0,8 MB SmartCache,32,32.0,2.0,21.0,64-bit,8.0,SmartCache
+Xeon,Server,294.0,4,8.0,2.4,45.0,8 MB SmartCache,32,32.0,2.0,21.0,64-bit,8.0,SmartCache
+Xeon,Server,332.5,4,8.0,3.4,95.0,8 MB SmartCache,32,32.0,2.0,21.0,64-bit,8.0,SmartCache
+Xeon,Server,333.5,4,8.0,3.4,80.0,8 MB SmartCache,32,32.0,2.0,21.0,64-bit,8.0,SmartCache
+Xeon,Server,617.5,4,8.0,3.5,95.0,8 MB SmartCache,32,32.0,2.0,21.0,64-bit,8.0,SmartCache
+Xeon,Server,234.0,4,8.0,2.2,35.0,6 MB,14,128.0,2.0,25.6,64-bit,6.0,Normal
+Xeon,Server,199.0,4,8.0,2.2,45.0,6 MB,14,128.0,2.0,25.6,64-bit,6.0,Normal
+Xeon,Server,199.0,4,8.0,2.4,45.0,6 MB,14,128.0,2.0,25.6,64-bit,6.0,Normal
+Xeon,Server,256.0,4,8.0,2.0,45.0,6 MB,14,128.0,2.0,25.6,64-bit,6.0,Normal
+Xeon,Server,259.0,4,8.0,2.2,35.0,6 MB,14,128.0,2.0,25.6,64-bit,6.0,Normal
+Xeon,Server,389.0,6,12.0,1.9,35.0,9 MB,14,128.0,2.0,25.6,64-bit,9.0,Normal
+Xeon,Server,324.0,4,8.0,1.3,20.0,6 MB,14,128.0,2.0,25.6,64-bit,6.0,Normal
+Xeon,Server,348.0,6,12.0,2.2,45.0,9 MB,14,128.0,2.0,25.6,64-bit,9.0,Normal
+Xeon,Server,470.0,6,12.0,2.1,45.0,9 MB,14,128.0,2.0,25.6,64-bit,9.0,Normal
+Xeon,Server,571.0,8,16.0,1.7,35.0,12 MB,14,128.0,2.0,25.6,64-bit,12.0,Normal
+Xeon,Server,590.0,8,16.0,1.6,35.0,12 MB,14,128.0,2.0,25.6,64-bit,12.0,Normal
+Xeon,Server,581.0,8,16.0,2.0,45.0,12 MB,14,128.0,2.0,25.6,64-bit,12.0,Normal
+Xeon,Server,581.0,8,16.0,2.1,45.0,12 MB,14,128.0,2.0,25.6,64-bit,12.0,Normal
+Xeon,Server,652.0,8,16.0,1.9,45.0,12 MB,14,128.0,2.0,25.6,64-bit,12.0,Normal
+Xeon,Server,675.0,8,16.0,2.0,45.0,12 MB,14,128.0,2.0,25.6,64-bit,12.0,Normal
+Xeon,Server,883.0,12,24.0,1.5,45.0,18 MB,14,128.0,2.0,25.6,64-bit,18.0,Normal
+Xeon,Server,844.0,12,24.0,1.5,45.0,18 MB,14,128.0,2.0,25.6,64-bit,18.0,Normal
+Xeon,Server,1299.0,12,24.0,2.1,65.0,18 MB,14,128.0,2.0,25.6,64-bit,18.0,Normal
+Xeon,Server,855.0,8,16.0,2.3,65.0,12 MB,14,128.0,2.0,25.6,64-bit,12.0,Normal
+Xeon,Server,1222.0,16,32.0,1.3,45.0,24 MB,14,128.0,2.0,25.6,64-bit,24.0,Normal
+Xeon,Server,1477.0,16,32.0,1.3,45.0,24 MB,14,128.0,2.0,25.6,64-bit,24.0,Normal
+Legacy,Server,223.0,4,4.0,2.13,80.0,8 MB SmartCache,32,288.0,3.0,25.6,64-bit,8.0,SmartCache
+Legacy,Server,277.5,4,4.0,2.26,80.0,8 MB SmartCache,32,288.0,3.0,25.6,64-bit,8.0,SmartCache
+Legacy,Server,380.0,4,8.0,2.4,80.0,12 MB SmartCache,32,288.0,3.0,25.6,64-bit,12.0,SmartCache
+Legacy,Server,552.5,4,8.0,2.53,80.0,12 MB SmartCache,32,288.0,3.0,25.6,64-bit,12.0,SmartCache
+Legacy,Server,775.5,4,8.0,2.66,80.0,12 MB SmartCache,32,288.0,3.0,25.6,64-bit,12.0,SmartCache
+Legacy,Server,539.5,6,12.0,2.4,80.0,12 MB SmartCache,32,288.0,3.0,32.0,64-bit,12.0,SmartCache
+Legacy,Server,775.5,6,12.0,2.53,80.0,12 MB SmartCache,32,288.0,3.0,32.0,64-bit,12.0,SmartCache
+Legacy,Server,440.0,4,4.0,1.86,40.0,12 MB SmartCache,32,288.0,3.0,25.6,64-bit,12.0,SmartCache
+Legacy,Server,437.0,2,2.0,1.86,80.0,4 MB SmartCache,45,144.0,3.0,19.2,64-bit,4.0,SmartCache
+Legacy,Server,552.5,4,8.0,2.13,40.0,12 MB SmartCache,32,288.0,3.0,25.6,64-bit,12.0,SmartCache
+Legacy,Server,552.5,2,2.0,2.0,80.0,4 MB SmartCache,45,144.0,3.0,19.2,64-bit,4.0,SmartCache
+Legacy,Server,221.0,4,4.0,2.0,80.0,4 MB SmartCache,45,144.0,3.0,19.2,64-bit,4.0,SmartCache
+Legacy,Server,347.0,4,4.0,2.13,80.0,4 MB SmartCache,45,144.0,3.0,19.2,64-bit,4.0,SmartCache
+Legacy,Server,997.5,6,12.0,2.26,60.0,12 MB SmartCache,32,288.0,3.0,32.0,64-bit,12.0,SmartCache
+Legacy,Server,997.5,4,4.0,2.26,80.0,4 MB SmartCache,45,144.0,3.0,19.2,64-bit,4.0,SmartCache
+Legacy,Server,774.0,4,8.0,2.93,130.0,12 MB SmartCache,32,288.0,3.0,25.6,64-bit,12.0,SmartCache
+Legacy,Server,774.0,4,8.0,2.26,80.0,8 MB SmartCache,45,144.0,3.0,25.6,64-bit,8.0,SmartCache
+Legacy,Server,997.5,6,12.0,2.66,95.0,12 MB SmartCache,32,288.0,3.0,32.0,64-bit,12.0,SmartCache
+Legacy,Server,997.5,4,8.0,2.4,80.0,8 MB SmartCache,45,144.0,3.0,25.6,64-bit,8.0,SmartCache
+Legacy,Server,1220.5,6,12.0,2.8,95.0,12 MB SmartCache,32,288.0,3.0,32.0,64-bit,12.0,SmartCache
+Legacy,Server,940.0,4,8.0,2.53,80.0,8 MB SmartCache,45,144.0,3.0,25.6,64-bit,8.0,SmartCache
+Legacy,Server,1440.0,4,8.0,3.06,95.0,12 MB SmartCache,32,288.0,3.0,32.0,64-bit,12.0,SmartCache
+Legacy,Server,1440.0,4,4.0,2.13,60.0,4 MB SmartCache,45,144.0,3.0,19.2,64-bit,4.0,SmartCache
+Legacy,Server,1441.5,6,12.0,2.93,95.0,12 MB SmartCache,32,288.0,3.0,32.0,64-bit,12.0,SmartCache
+Legacy,Embedded,403.0,2,4.0,2.0,38.0,8 MB SmartCache,45,144.0,3.0,25.6,64-bit,8.0,SmartCache
+Legacy,Server,478.0,4,8.0,3.2,95.0,12 MB SmartCache,32,288.0,3.0,32.0,64-bit,12.0,SmartCache
+Legacy,Server,201.0,2,4.0,2.26,30.0,4 MB SmartCache,32,16.38,2.0,17.0,64-bit,4.0,SmartCache
+Legacy,Embedded,504.0,4,8.0,2.13,60.0,8 MB SmartCache,45,144.0,3.0,25.6,64-bit,8.0,SmartCache
+Legacy,Server,1441.5,6,12.0,3.06,95.0,12 MB SmartCache,32,288.0,3.0,32.0,64-bit,12.0,SmartCache
+Legacy,Server,594.0,6,12.0,3.2,130.0,12 MB SmartCache,32,24.0,3.0,25.6,64-bit,12.0,SmartCache
+Legacy,Server,305.0,4,8.0,1.86,45.0,8 MB SmartCache,45,32.0,2.0,21.0,64-bit,8.0,SmartCache
+Legacy,Server,305.0,4,8.0,2.26,60.0,8 MB SmartCache,45,144.0,3.0,25.6,64-bit,8.0,SmartCache
+Legacy,Server,305.0,4,8.0,2.66,130.0,8 MB SmartCache,45,24.0,3.0,25.6,64-bit,8.0,SmartCache
+Legacy,Server,1663.0,4,8.0,3.46,130.0,12 MB SmartCache,32,288.0,3.0,32.0,64-bit,12.0,SmartCache
+Legacy,Server,213.5,4,4.0,2.4,95.0,8 MB SmartCache,45,32.0,2.0,21.0,64-bit,8.0,SmartCache
+Legacy,Server,213.5,4,8.0,2.4,60.0,8 MB SmartCache,45,144.0,3.0,25.6,64-bit,8.0,SmartCache
+Legacy,Server,305.0,4,8.0,2.8,130.0,8 MB SmartCache,45,24.0,3.0,25.6,64-bit,8.0,SmartCache
+Legacy,Server,230.0,4,8.0,2.53,95.0,8 MB SmartCache,45,32.0,2.0,21.0,64-bit,8.0,SmartCache
+Legacy,Server,594.0,4,8.0,2.93,130.0,8 MB SmartCache,45,24.0,3.0,25.6,64-bit,8.0,SmartCache
+Legacy,Server,594.0,4,8.0,3.2,130.0,8 MB SmartCache,45,144.0,3.0,32.0,64-bit,8.0,SmartCache
+Legacy,Server,594.0,6,12.0,3.33,130.0,12 MB SmartCache,32,24.0,3.0,32.0,64-bit,12.0,SmartCache
+Legacy,Server,1664.5,6,12.0,3.33,130.0,12 MB SmartCache,32,288.0,3.0,32.0,64-bit,12.0,SmartCache
+Legacy,Server,249.0,4,8.0,2.66,95.0,8 MB SmartCache,45,32.0,2.0,21.0,64-bit,8.0,SmartCache
+Legacy,Server,249.0,4,8.0,3.33,130.0,8 MB SmartCache,45,144.0,3.0,32.0,64-bit,8.0,SmartCache
+Legacy,Server,305.0,4,8.0,3.06,130.0,8 MB SmartCache,45,24.0,3.0,25.6,64-bit,8.0,SmartCache
+Legacy,Server,1663.0,4,8.0,3.6,130.0,12 MB SmartCache,32,288.0,3.0,32.0,64-bit,12.0,SmartCache
+Legacy,Server,333.5,4,8.0,2.8,95.0,8 MB SmartCache,45,32.0,2.0,21.0,64-bit,8.0,SmartCache
+Legacy,Server,305.0,4,8.0,3.2,130.0,8 MB SmartCache,45,24.0,3.0,25.6,64-bit,8.0,SmartCache
+Legacy,Server,305.0,4,8.0,2.66,95.0,8 MB SmartCache,45,144.0,3.0,32.0,64-bit,8.0,SmartCache
+Xeon,Server,1477.0,18,36.0,2.3,140.0,24.75 MB,14,512.0,4.0,85.3,64-bit,24.75,Normal
+Xeon,Server,1440.0,10,20.0,3.3,140.0,13.75 MB,14,512.0,4.0,85.3,64-bit,13.75,Normal
+Xeon,Server,1113.0,8,16.0,3.7,140.0,11 MB,14,512.0,4.0,85.3,64-bit,11.0,Normal
+Xeon,Server,835.0,6,12.0,3.7,140.0,8.25 MB,14,512.0,4.0,85.3,64-bit,8.25,Normal
+Xeon,Server,617.0,6,12.0,3.6,140.0,8.25 MB,14,512.0,4.0,85.3,64-bit,8.25,Normal
+Xeon,Server,444.0,4,8.0,4.0,120.0,8.25 MB,14,512.0,4.0,85.3,64-bit,8.25,Normal
+Xeon,Server,294.0,4,8.0,3.6,120.0,8.25 MB,14,512.0,4.0,85.3,64-bit,8.25,Normal
+Legacy,Server,1980.0,6,12.0,3.46,130.0,12 MB SmartCache,32,24.0,3.0,32.0,64-bit,12.0,SmartCache
+Legacy,Server,1664.5,6,12.0,3.46,130.0,12 MB SmartCache,32,288.0,3.0,32.0,64-bit,12.0,SmartCache
+Legacy,Server,339.0,4,8.0,2.93,95.0,8 MB SmartCache,45,32.0,2.0,21.0,64-bit,8.0,SmartCache
+Legacy,Server,1059.0,4,8.0,3.2,130.0,8 MB SmartCache,45,24.0,3.0,32.0,64-bit,8.0,SmartCache
+Legacy,Server,1059.0,4,8.0,2.8,95.0,8 MB SmartCache,45,144.0,3.0,32.0,64-bit,8.0,SmartCache
+Legacy,Server,623.0,4,8.0,3.06,95.0,8 MB SmartCache,45,32.0,2.0,21.0,64-bit,8.0,SmartCache
+Legacy,Server,1059.0,4,8.0,3.33,130.0,8 MB SmartCache,45,24.0,3.0,32.0,64-bit,8.0,SmartCache
+Legacy,Server,1059.0,4,8.0,2.93,95.0,8 MB SmartCache,45,144.0,3.0,32.0,64-bit,8.0,SmartCache
+Xeon,Server,294.0,60,120.0,1.05,225.0,30 MB L2,22,8.0,16.0,320.0,64-bit,30.0,L2
+Xeon,Server,294.0,60,120.0,1.05,245.0,30 MB L2,22,8.0,16.0,352.0,64-bit,30.0,L2
+Xeon,Server,294.0,61,122.0,1.24,300.0,30.5 MB L2,22,16.0,16.0,352.0,64-bit,30.5,L2
+Xeon,Server,294.0,61,122.0,1.24,300.0,30.5 MB L2,22,16.0,16.0,352.0,64-bit,30.5,L2
+Xeon,Server,294.0,61,122.0,1.24,270.0,30.5 MB L2,22,16.0,16.0,352.0,64-bit,30.5,L2
+Xeon,Server,294.0,61,122.0,1.24,300.0,30.5 MB L2,22,16.0,16.0,352.0,64-bit,30.5,L2
+Xeon,Server,3213.0,72,144.0,1.5,245.0,36 MB L2,14,384.0,6.0,115.2,64-bit,36.0,L2
+Xeon,Server,2591.0,68,136.0,1.4,230.0,34 MB L2,14,384.0,6.0,115.2,64-bit,34.0,L2
+Xeon,Server,2436.0,68,136.0,1.4,215.0,34 MB L2,14,384.0,6.0,115.2,64-bit,34.0,L2
+Xeon,Server,2147.0,64,128.0,1.3,230.0,32 MB L2,14,384.0,6.0,115.2,64-bit,32.0,L2
+Xeon,Server,1992.0,64,128.0,1.3,215.0,32 MB L2,14,384.0,6.0,115.2,64-bit,32.0,L2
+Xeon,Server,2036.0,64,128.0,1.3,230.0,32 MB L2,14,384.0,6.0,102.0,64-bit,32.0,L2
+Xeon,Server,1881.0,64,128.0,1.3,215.0,32 MB L2,14,384.0,6.0,102.0,64-bit,32.0,L2
+Xeon,Server,774.0,6,12.0,1.73,105.0,18 MB SmartCache,32,1044.48,4.0,68.0,64-bit,18.0,SmartCache
+Xeon,Server,774.0,12,24.0,2.3,105.0,24 MB,22,1576.96,4.0,68.0,64-bit,24.0,Normal
+Xeon,Server,1223.0,8,16.0,2.0,115.0,20 MB Last Level Cache,22,1576.96,4.0,85.0,64-bit,20.0,Last Level Cache
+Xeon,Server,1223.0,8,16.0,2.1,115.0,20 MB,14,3143.68,4.0,85.0,64-bit,20.0,Normal
+Xeon,Server,218.0,6,6.0,1.7,85.0,8.25 MB L3,14,768.0,6.0,115.2,64-bit,8.25,L3
+Celeron,Mobile,75.0,2,2.0,1.8,35.0,2 MB SmartCache,22,32.0,2.0,25.6,64-bit,2.0,SmartCache
+Celeron,Embedded,86.0,2,2.0,2.2,37.0,2 MB SmartCache,22,32.0,2.0,25.6,64-bit,2.0,SmartCache
+Pentium,Desktop,64.0,2,2.0,2.8,55.0,3 MB SmartCache,22,32.0,2.0,21.0,64-bit,3.0,SmartCache
+Pentium,Server,103.0,2,2.0,1.2,20.0,3 MB,14,128.0,2.0,25.6,64-bit,3.0,Normal
+Core,Mobile,568.0,4,8.0,2.7,55.0,8 MB SmartCache,32,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Core,Mobile,281.0,2,4.0,1.6,11.5,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Desktop,218.5,4,4.0,3.4,84.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,426.0,2,4.0,3.0,28.0,4 MB,22,16.0,2.0,25.6,64-bit,4.0,Normal
+Core,Mobile,426.0,2,4.0,0.8,4.5,4 MB,14,16.0,2.0,25.6,64-bit,4.0,Normal
+Core,Mobile,426.0,2,4.0,0.8,4.5,4 MB,14,16.0,2.0,25.6,64-bit,4.0,Normal
+Core,Mobile,281.0,2,4.0,2.2,15.0,3 MB,14,16.0,2.0,25.6,64-bit,3.0,Normal
+Core,Mobile,315.0,2,4.0,1.6,15.0,3 MB,14,16.0,2.0,25.6,64-bit,3.0,Normal
+Core,Mobile,315.0,2,4.0,2.7,28.0,3 MB,14,16.0,2.0,25.6,64-bit,3.0,Normal
+Core,Mobile,315.0,2,4.0,2.9,28.0,3 MB,14,16.0,2.0,25.6,64-bit,3.0,Normal
+Core,Mobile,281.0,2,4.0,2.3,15.0,3 MB,14,16.0,2.0,25.6,64-bit,3.0,Normal
+Core,Mobile,289.0,2,4.0,3.1,47.0,4 MB,14,32.0,2.0,25.6,64-bit,4.0,Normal
+Core,Mobile,315.0,2,4.0,1.8,15.0,3 MB,14,16.0,2.0,25.6,64-bit,3.0,Normal
+Core,Desktop,244.0,4,4.0,2.8,65.0,4 MB,14,32.0,2.0,29.86,64-bit,4.0,Normal
+Core,Desktop,276.5,4,4.0,3.1,65.0,4 MB,14,32.0,2.0,25.6,64-bit,4.0,Normal
+Core,Mobile,275.0,2,4.0,2.0,15.0,3 MB,14,16.0,2.0,25.6,64-bit,3.0,Normal
+Core,Desktop,265.0,4,4.0,3.1,65.0,4 MB,14,32.0,2.0,29.86,64-bit,4.0,Normal
+Core,Mobile,281.0,2,4.0,2.1,15.0,3 MB,14,16.0,2.0,25.6,64-bit,3.0,Normal
+Core,Mobile,275.0,2,4.0,2.1,15.0,3 MB,14,16.0,2.0,25.6,64-bit,3.0,Normal
+Core,Mobile,281.0,2,4.0,2.2,15.0,3 MB,14,16.0,2.0,25.6,64-bit,3.0,Normal
+Core,Mobile,315.0,2,4.0,2.5,28.0,3 MB,14,16.0,2.0,25.6,64-bit,3.0,Normal
+Core,Mobile,281.0,2,4.0,0.8,4.5,4 MB,14,16.0,2.0,25.6,64-bit,4.0,Normal
+Core,Mobile,281.0,2,4.0,0.9,4.5,4 MB,14,16.0,2.0,25.6,64-bit,4.0,Normal
+Core,Mobile,281.0,2,4.0,1.1,4.5,4 MB,14,16.0,2.0,25.6,64-bit,4.0,Normal
+Core,Mobile,281.0,2,4.0,1.1,4.5,4 MB,14,16.0,2.0,25.6,64-bit,4.0,Normal
+Core,Mobile,281.0,2,4.0,1.2,4.5,4 MB,14,16.0,2.0,25.6,64-bit,4.0,Normal
+Core,Mobile,426.0,2,4.0,2.8,28.0,4 MB SmartCache,22,16.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Mobile,426.0,2,4.0,1.5,15.0,4 MB SmartCache,22,16.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Mobile,393.0,2,4.0,2.0,15.0,4 MB SmartCache,22,16.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Mobile,393.0,2,4.0,1.8,15.0,4 MB SmartCache,22,16.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Mobile,426.0,2,4.0,1.7,15.0,4 MB SmartCache,22,16.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Mobile,393.0,2,4.0,1.7,11.5,4 MB SmartCache,22,16.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Mobile,393.0,2,4.0,3.0,37.0,4 MB SmartCache,22,32.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Mobile,393.0,2,4.0,2.1,15.0,4 MB SmartCache,22,16.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Mobile,346.0,2,4.0,2.9,37.0,4 MB SmartCache,22,32.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Desktop,303.0,4,8.0,2.7,45.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Core,Desktop,307.5,4,8.0,3.2,65.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Core,Desktop,307.5,4,8.0,3.6,84.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Core,Desktop,303.0,4,8.0,2.2,35.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Core,Desktop,317.0,4,8.0,3.5,84.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Core,Embedded,303.0,4,8.0,2.3,45.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Core,Desktop,303.0,4,8.0,2.5,45.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Core,Desktop,304.0,4,8.0,3.1,65.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Core,Desktop,358.0,4,8.0,3.2,65.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,307.5,4,8.0,3.4,84.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Core,Desktop,303.0,4,8.0,2.0,35.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Core,Desktop,344.5,4,8.0,3.5,84.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Core,Desktop,344.5,4,8.0,4.0,88.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Core,Mobile,434.0,4,8.0,2.2,47.0,6 MB,22,32.0,2.0,25.6,64-bit,6.0,Normal
+Core,Mobile,434.0,4,8.0,2.1,47.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,434.0,4,8.0,2.0,47.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,378.0,4,8.0,2.4,37.0,6 MB,22,32.0,2.0,25.6,64-bit,6.0,Normal
+Core,Mobile,378.0,4,8.0,2.6,47.0,6 MB,22,32.0,2.0,25.6,64-bit,6.0,Normal
+Core,Mobile,378.0,4,8.0,2.3,37.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,378.0,4,8.0,2.3,37.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,378.0,4,8.0,2.5,47.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,378.0,4,8.0,2.5,47.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,378.0,4,8.0,2.2,37.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,378.0,4,8.0,2.2,37.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Embedded,459.0,4,8.0,2.0,27.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Core,Mobile,378.0,4,8.0,2.4,47.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,378.0,4,8.0,2.4,47.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Embedded,378.0,4,8.0,2.4,47.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Embedded,459.0,4,8.0,2.7,43.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Core,Mobile,434.0,4,8.0,2.5,47.0,6 MB,22,32.0,2.0,25.6,64-bit,6.0,Normal
+Core,Mobile,434.0,4,8.0,2.4,47.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,434.0,4,8.0,2.3,47.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,378.0,4,8.0,2.8,47.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,380.0,4,8.0,2.7,47.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,623.0,4,8.0,2.8,47.0,6 MB,22,32.0,2.0,25.6,64-bit,6.0,Normal
+Core,Mobile,623.0,4,8.0,2.6,47.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,623.0,4,8.0,2.4,47.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,569.0,4,8.0,2.9,47.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Core,Mobile,570.0,4,8.0,2.8,47.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Core,Mobile,315.0,2,4.0,2.6,28.0,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,315.0,2,4.0,2.6,28.0,3 MB,22,16.0,2.0,25.6,64-bit,3.0,Normal
+Core,Mobile,315.0,2,4.0,1.4,15.0,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,315.0,2,4.0,2.4,28.0,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,315.0,2,4.0,1.3,15.0,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,281.0,2,4.0,1.6,11.5,3 MB,22,16.0,2.0,25.6,64-bit,3.0,Normal
+Core,Mobile,281.0,2,4.0,1.5,11.5,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,281.0,2,4.0,1.7,15.0,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,225.0,2,4.0,2.6,37.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,225.0,2,4.0,2.9,47.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,281.0,2,4.0,1.6,11.5,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,281.0,2,4.0,1.4,11.5,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,281.0,2,4.0,1.6,15.0,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,225.0,2,4.0,2.5,37.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,225.0,2,4.0,1.5,15.0,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,225.0,2,4.0,2.8,47.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,315.0,2,4.0,1.4,15.0,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,266.0,2,4.0,2.9,37.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,266.0,2,4.0,2.8,37.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,281.0,2,4.0,2.0,15.0,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,281.0,2,4.0,2.7,37.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,315.0,2,4.0,2.8,28.0,3 MB,22,16.0,2.0,25.6,64-bit,3.0,Normal
+Core,Mobile,315.0,2,4.0,1.6,11.5,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,281.0,2,4.0,1.6,11.5,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,281.0,2,4.0,1.9,15.0,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,226.0,2,4.0,2.6,37.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Desktop,184.5,4,4.0,3.0,84.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,184.5,4,4.0,3.1,84.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,184.5,4,4.0,2.8,65.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,182.0,4,4.0,2.7,65.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,184.5,4,4.0,3.2,84.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,182.0,4,4.0,2.9,65.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,182.0,4,4.0,1.9,35.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Embedded,266.0,2,4.0,2.7,37.0,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Embedded,266.0,2,4.0,1.6,25.0,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Embedded,324.0,2,4.0,2.5,27.0,4 MB SmartCache,22,32.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Embedded,266.0,2,4.0,2.9,37.0,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Embedded,266.0,2,4.0,1.8,25.0,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Desktop,192.0,4,4.0,2.0,35.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,197.0,4,4.0,3.0,65.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,197.0,4,4.0,3.3,84.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Embedded,192.0,2,4.0,2.7,35.0,4 MB SmartCache,22,32.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Desktop,193.5,2,4.0,2.9,35.0,4 MB SmartCache,22,32.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Desktop,193.5,4,4.0,2.9,65.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,255.0,4,4.0,2.7,65.0,4 MB SmartCache,22,32.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Desktop,197.0,4,4.0,3.2,84.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,213.0,4,4.0,2.5,45.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,218.5,4,4.0,3.2,65.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,242.5,4,4.0,3.5,88.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,218.5,4,4.0,3.5,84.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,213.0,4,4.0,2.3,45.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,276.0,4,4.0,3.0,65.0,4 MB SmartCache,22,32.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Desktop,213.0,4,4.0,3.1,65.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,242.5,4,4.0,3.4,84.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,281.0,2,4.0,1.9,15.0,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,275.0,2,4.0,1.9,15.0,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,281.0,2,4.0,1.5,11.5,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,281.0,2,4.0,1.5,11.5,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,281.0,2,4.0,1.3,11.5,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,281.0,2,4.0,1.7,15.0,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,275.0,2,4.0,1.7,15.0,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,225.0,2,4.0,2.4,37.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Desktop,117.0,2,4.0,3.4,54.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Desktop,117.0,2,4.0,2.9,35.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Desktop,117.0,2,4.0,3.5,54.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Desktop,117.0,2,4.0,3.0,35.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Desktop,117.0,2,4.0,3.6,54.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Desktop,117.0,2,4.0,3.1,35.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Desktop,117.0,2,4.0,3.7,54.0,3 MB,22,32.0,2.0,25.6,64-bit,3.0,Normal
+Core,Desktop,117.0,2,4.0,3.2,35.0,3 MB,22,32.0,2.0,25.6,64-bit,3.0,Normal
+Core,Mobile,315.0,2,4.0,2.0,28.0,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,281.0,2,4.0,2.0,15.0,3 MB,22,16.0,2.0,25.6,64-bit,3.0,Normal
+Core,Embedded,225.0,2,4.0,1.8,25.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,225.0,2,4.0,2.6,37.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Embedded,225.0,2,4.0,2.6,37.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Embedded,225.0,2,4.0,1.6,25.0,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,225.0,2,4.0,2.5,37.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,281.0,2,4.0,1.8,15.0,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Embedded,225.0,2,4.0,2.4,37.0,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Desktop,138.0,2,4.0,3.3,35.0,4 MB,22,32.0,2.0,25.6,64-bit,4.0,Normal
+Core,Desktop,142.5,2,4.0,3.8,54.0,4 MB SmartCache,22,32.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Desktop,138.0,2,4.0,3.2,35.0,4 MB SmartCache,22,32.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Desktop,142.5,2,4.0,3.7,54.0,4 MB SmartCache,22,32.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Desktop,138.0,2,4.0,3.1,35.0,4 MB SmartCache,22,32.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Desktop,142.5,2,4.0,3.6,54.0,4 MB SmartCache,22,32.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Desktop,153.0,2,4.0,3.6,54.0,4 MB SmartCache,22,32.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Embedded,122.0,2,4.0,2.4,35.0,4 MB SmartCache,22,32.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Embedded,138.0,2,4.0,2.6,35.0,4 MB SmartCache,22,32.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Desktop,138.0,2,4.0,3.0,35.0,4 MB SmartCache,22,32.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Desktop,142.5,2,4.0,3.5,54.0,4 MB SmartCache,22,32.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Mobile,138.0,2,4.0,2.13,35.0,3 MB SmartCache,32,8.79,2.0,17.1,64-bit,3.0,SmartCache
+Core,Mobile,177.0,2,4.0,2.13,35.0,3 MB SmartCache,32,8.0,2.0,17.1,64-bit,3.0,SmartCache
+Core,Mobile,177.0,2,4.0,1.2,18.0,3 MB SmartCache,32,8.0,2.0,12.8,64-bit,3.0,SmartCache
+Core,Mobile,177.0,2,4.0,2.26,35.0,3 MB SmartCache,32,8.0,2.0,17.1,64-bit,3.0,SmartCache
+Core,Mobile,177.0,2,4.0,2.4,35.0,3 MB SmartCache,32,8.0,2.0,17.1,64-bit,3.0,SmartCache
+Core,Mobile,177.0,2,4.0,2.53,35.0,3 MB SmartCache,32,8.0,2.0,17.1,64-bit,3.0,SmartCache
+Core,Mobile,177.0,2,4.0,1.33,18.0,3 MB SmartCache,32,8.0,2.0,12.8,64-bit,3.0,SmartCache
+Core,Desktop,117.0,2,4.0,2.93,73.0,4 MB SmartCache,32,16.38,2.0,21.0,64-bit,4.0,SmartCache
+Core,Desktop,113.0,2,4.0,3.06,73.0,4 MB SmartCache,32,16.38,2.0,21.0,64-bit,4.0,SmartCache
+Core,Desktop,117.0,2,4.0,3.2,73.0,4 MB SmartCache,32,16.38,2.0,21.0,64-bit,4.0,SmartCache
+Core,Mobile,117.0,2,4.0,2.26,35.0,3 MB SmartCache,32,8.0,2.0,17.1,64-bit,3.0,SmartCache
+Core,Mobile,117.0,2,4.0,1.2,18.0,3 MB SmartCache,32,8.0,2.0,12.8,64-bit,3.0,SmartCache
+Core,Mobile,117.0,2,4.0,2.4,35.0,3 MB SmartCache,32,8.0,2.0,17.1,64-bit,3.0,SmartCache
+Core,Mobile,117.0,2,4.0,2.53,35.0,3 MB SmartCache,32,8.0,2.0,17.1,64-bit,3.0,SmartCache
+Core,Mobile,117.0,2,4.0,1.33,18.0,3 MB SmartCache,32,8.0,2.0,12.8,64-bit,3.0,SmartCache
+Core,Embedded,210.0,2,4.0,2.4,35.0,3 MB SmartCache,32,8.79,2.0,17.1,64-bit,3.0,SmartCache
+Core,Mobile,218.5,2,4.0,2.4,35.0,3 MB SmartCache,32,8.3,2.0,17.1,64-bit,3.0,SmartCache
+Core,Mobile,218.5,2,4.0,1.07,18.0,3 MB SmartCache,32,8.0,2.0,12.8,64-bit,3.0,SmartCache
+Core,Mobile,269.0,2,4.0,2.53,35.0,3 MB SmartCache,32,8.0,2.0,17.1,64-bit,3.0,SmartCache
+Core,Mobile,269.0,2,4.0,1.2,18.0,3 MB SmartCache,32,8.0,2.0,12.8,64-bit,3.0,SmartCache
+Core,Mobile,269.0,2,4.0,2.66,35.0,3 MB SmartCache,32,8.0,2.0,17.1,64-bit,3.0,SmartCache
+Core,Mobile,269.0,2,4.0,1.33,18.0,3 MB SmartCache,32,8.0,2.0,12.8,64-bit,3.0,SmartCache
+Core,Mobile,269.0,2,4.0,2.66,35.0,3 MB SmartCache,32,8.0,2.0,17.1,64-bit,3.0,SmartCache
+Core,Desktop,177.0,2,4.0,3.2,73.0,4 MB SmartCache,32,16.38,2.0,21.0,64-bit,4.0,SmartCache
+Core,Desktop,177.0,2,4.0,3.2,73.0,4 MB SmartCache,32,16.38,2.0,21.0,64-bit,4.0,SmartCache
+Core,Desktop,185.0,2,4.0,3.33,73.0,4 MB SmartCache,32,16.38,2.0,21.0,64-bit,4.0,SmartCache
+Core,Desktop,177.0,2,4.0,3.33,87.0,4 MB SmartCache,32,16.38,2.0,21.0,64-bit,4.0,SmartCache
+Core,Desktop,305.0,2,4.0,3.46,73.0,4 MB SmartCache,32,16.6,2.0,21.0,64-bit,4.0,SmartCache
+Core,Desktop,203.0,4,4.0,2.66,95.0,8 MB SmartCache,45,16.0,2.0,21.0,64-bit,8.0,SmartCache
+Core,Desktop,279.0,4,4.0,2.4,82.0,8 MB SmartCache,45,16.0,2.0,21.0,64-bit,8.0,SmartCache
+Core,Desktop,213.0,4,4.0,2.8,95.0,8 MB SmartCache,45,16.0,2.0,21.0,64-bit,8.0,SmartCache
+Core,Embedded,247.0,2,4.0,2.0,25.0,4 MB SmartCache,32,8.79,2.0,17.1,64-bit,4.0,SmartCache
+Core,Mobile,247.0,2,4.0,2.0,25.0,4 MB SmartCache,32,8.0,2.0,17.1,64-bit,4.0,SmartCache
+Core,Mobile,250.0,2,4.0,2.66,35.0,4 MB SmartCache,32,8.0,2.0,17.1,64-bit,4.0,SmartCache
+Core,Embedded,248.0,2,4.0,1.06,18.0,4 MB SmartCache,32,8.79,2.0,12.8,64-bit,4.0,SmartCache
+Core,Mobile,248.0,2,4.0,1.06,18.0,4 MB SmartCache,32,8.0,2.0,12.8,64-bit,4.0,SmartCache
+Core,Mobile,248.0,2,4.0,2.13,25.0,4 MB SmartCache,32,8.0,2.0,17.1,64-bit,4.0,SmartCache
+Core,Mobile,248.0,2,4.0,2.8,35.0,4 MB SmartCache,32,8.0,2.0,17.1,64-bit,4.0,SmartCache
+Core,Mobile,248.0,2,4.0,1.2,18.0,4 MB SmartCache,32,8.0,2.0,12.8,64-bit,4.0,SmartCache
+Core,Mobile,248.0,2,4.0,2.26,25.0,4 MB SmartCache,32,8.0,2.0,17.1,64-bit,4.0,SmartCache
+Core,Mobile,248.0,2,4.0,1.33,18.0,4 MB,32,8.79,2.0,12.8,64-bit,4.0,Normal
+Core,Mobile,248.0,2,4.0,1.33,18.0,4 MB SmartCache,32,8.0,2.0,12.8,64-bit,4.0,SmartCache
+Core,Mobile,248.0,2,4.0,1.46,18.0,4 MB SmartCache,32,8.0,2.0,12.8,64-bit,4.0,SmartCache
+Core,Mobile,380.0,4,8.0,1.73,45.0,6 MB SmartCache,45,8.0,2.0,21.0,64-bit,6.0,SmartCache
+Core,Mobile,570.0,4,8.0,1.86,45.0,8 MB SmartCache,45,8.0,2.0,21.0,64-bit,8.0,SmartCache
+Core,Desktop,362.0,4,8.0,2.53,82.0,8 MB SmartCache,45,16.0,2.0,21.0,64-bit,8.0,SmartCache
+Core,Desktop,305.0,4,8.0,2.93,95.0,8 MB SmartCache,45,16.0,2.0,21.0,64-bit,8.0,SmartCache
+Core,Desktop,305.0,4,8.0,2.66,82.0,8 MB SmartCache,45,16.0,2.0,21.0,64-bit,8.0,SmartCache
+Core,Desktop,353.0,4,8.0,2.93,95.0,8 MB SmartCache,45,16.0,2.0,21.0,64-bit,8.0,SmartCache
+Core,Desktop,353.0,4,8.0,3.06,95.0,8 MB SmartCache,45,16.0,2.0,21.0,64-bit,8.0,SmartCache
+Core,Desktop,305.0,4,8.0,2.8,130.0,8 MB SmartCache,45,24.0,3.0,25.6,64-bit,8.0,SmartCache
+Core,Desktop,555.0,4,8.0,2.93,130.0,8 MB SmartCache,45,24.0,3.0,25.6,64-bit,8.0,SmartCache
+Core,Desktop,305.0,4,8.0,3.06,130.0,8 MB SmartCache,45,24.0,3.0,25.6,64-bit,8.0,SmartCache
+Core,Desktop,305.0,4,8.0,3.2,130.0,8 MB SmartCache,45,24.0,3.0,25.6,64-bit,8.0,SmartCache
+Core,Desktop,594.0,6,12.0,3.2,130.0,12 MB SmartCache,32,24.0,3.0,25.6,64-bit,12.0,SmartCache
+Core,Desktop,594.0,6,12.0,3.33,130.0,12 MB SmartCache,32,24.0,3.0,32.0,64-bit,12.0,SmartCache
+Core,Desktop,117.0,2,4.0,3.33,73.0,4 MB SmartCache,32,16.38,2.0,21.0,64-bit,4.0,SmartCache
+Core,Mobile,117.0,2,4.0,2.66,35.0,3 MB SmartCache,32,8.0,2.0,17.1,64-bit,3.0,SmartCache
+Core,Mobile,117.0,2,4.0,2.66,35.0,3 MB SmartCache,32,8.0,2.0,17.1,64-bit,3.0,SmartCache
+Core,Desktop,305.0,2,4.0,3.6,73.0,4 MB SmartCache,32,16.6,2.0,21.0,64-bit,4.0,SmartCache
+Core,Mobile,232.0,2,4.0,2.53,35.0,4 MB SmartCache,32,8.79,2.0,17.1,64-bit,4.0,SmartCache
+Core,Mobile,380.0,4,8.0,1.6,45.0,6 MB SmartCache,45,8.0,2.0,21.0,64-bit,6.0,SmartCache
+Core,Mobile,380.0,4,8.0,1.73,45.0,8 MB SmartCache,45,8.0,2.0,21.0,64-bit,8.0,SmartCache
+Core,Desktop,281.0,4,8.0,2.8,95.0,8 MB SmartCache,45,16.0,2.0,21.0,64-bit,8.0,SmartCache
+Core,Desktop,305.0,4,8.0,2.66,130.0,8 MB SmartCache,45,24.0,3.0,25.6,64-bit,8.0,SmartCache
+Core,Desktop,120.0,2,4.0,3.1,65.0,3 MB SmartCache,32,32.0,2.0,21.0,64-bit,3.0,SmartCache
+Core,Desktop,132.0,2,4.0,2.5,35.0,3 MB SmartCache,32,32.0,2.0,21.0,64-bit,3.0,SmartCache
+Core,Desktop,134.0,2,4.0,3.1,65.0,3 MB SmartCache,32,32.0,2.0,21.0,64-bit,3.0,SmartCache
+Core,Desktop,134.0,2,4.0,3.1,65.0,3 MB SmartCache,32,32.0,2.0,21.0,64-bit,3.0,SmartCache
+Core,Embedded,293.0,2,4.0,2.0,25.0,3 MB SmartCache,32,32.0,2.0,21.3,64-bit,3.0,SmartCache
+Core,Desktop,115.0,2,4.0,3.3,65.0,3 MB SmartCache,32,32.0,2.0,21.0,64-bit,3.0,SmartCache
+Core,Desktop,121.0,2,4.0,2.6,35.0,3 MB SmartCache,32,32.0,2.0,21.0,64-bit,3.0,SmartCache
+Core,Desktop,139.0,2,4.0,3.3,65.0,3 MB SmartCache,32,32.0,2.0,21.0,64-bit,3.0,SmartCache
+Core,Desktop,117.0,2,4.0,3.4,65.0,3 MB SmartCache,32,32.0,2.0,21.0,64-bit,3.0,SmartCache
+Core,Mobile,117.0,2,4.0,2.1,35.0,3 MB SmartCache,32,16.0,2.0,21.3,64-bit,3.0,SmartCache
+Core,Embedded,187.0,2,4.0,2.1,35.0,3 MB SmartCache,32,16.6,2.0,21.3,64-bit,3.0,SmartCache
+Core,Mobile,187.0,2,4.0,2.1,35.0,3 MB SmartCache,32,16.0,2.0,21.3,64-bit,3.0,SmartCache
+Core,Mobile,187.0,2,4.0,2.2,35.0,3 MB,32,16.0,2.0,21.3,64-bit,3.0,Normal
+Core,Mobile,187.0,2,4.0,2.2,35.0,3 MB L3,32,16.0,2.0,21.3,64-bit,3.0,L3
+Core,Mobile,187.0,2,4.0,2.2,35.0,3 MB SmartCache,32,16.6,2.0,21.3,64-bit,3.0,SmartCache
+Core,Embedded,209.0,2,4.0,1.3,17.0,3 MB SmartCache,32,16.6,2.0,21.3,64-bit,3.0,SmartCache
+Core,Mobile,209.0,2,4.0,2.3,35.0,3 MB SmartCache,32,16.0,2.0,21.3,64-bit,3.0,SmartCache
+Core,Mobile,209.0,2,4.0,2.3,35.0,3 MB SmartCache,32,16.0,2.0,21.3,64-bit,3.0,SmartCache
+Core,Mobile,209.0,2,4.0,1.3,17.0,3 MB L3,32,16.0,2.0,21.3,64-bit,3.0,L3
+Core,Mobile,209.0,2,4.0,1.4,17.0,3 MB SmartCache,32,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,250.0,2,4.0,1.4,17.0,3 MB SmartCache,32,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,250.0,2,4.0,2.4,35.0,3 MB SmartCache,32,16.0,2.0,21.3,64-bit,3.0,SmartCache
+Core,Mobile,250.0,2,4.0,1.5,17.0,3 MB SmartCache,32,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,250.0,2,4.0,1.5,17.0,3 MB SmartCache,32,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Desktop,187.0,4,4.0,2.8,95.0,6 MB SmartCache,32,32.0,2.0,21.0,64-bit,6.0,SmartCache
+Core,Desktop,187.0,4,4.0,2.9,95.0,6 MB SmartCache,32,32.0,2.0,21.0,64-bit,6.0,SmartCache
+Core,Desktop,177.0,4,4.0,3.0,95.0,6 MB SmartCache,32,32.0,2.0,21.0,64-bit,6.0,SmartCache
+Core,Desktop,187.0,4,4.0,3.1,95.0,6 MB SmartCache,32,32.0,2.0,21.0,64-bit,6.0,SmartCache
+Core,Desktop,187.0,2,4.0,2.7,35.0,3 MB SmartCache,32,32.0,2.0,21.0,64-bit,3.0,SmartCache
+Core,Desktop,174.0,4,4.0,3.1,95.0,6 MB SmartCache,32,32.0,2.0,21.0,64-bit,6.0,SmartCache
+Core,Desktop,174.0,4,4.0,2.5,65.0,6 MB SmartCache,32,32.0,2.0,21.0,64-bit,6.0,SmartCache
+Core,Desktop,174.0,4,4.0,2.5,65.0,6 MB SmartCache,32,32.0,2.0,21.0,64-bit,6.0,SmartCache
+Core,Mobile,174.0,2,4.0,2.3,35.0,3 MB SmartCache,32,16.0,2.0,21.3,64-bit,3.0,SmartCache
+Core,Mobile,174.0,2,4.0,2.4,35.0,3 MB SmartCache,32,16.0,2.0,21.3,64-bit,3.0,SmartCache
+Core,Mobile,174.0,2,4.0,2.5,35.0,3 MB SmartCache,32,16.0,2.0,21.3,64-bit,3.0,SmartCache
+Core,Mobile,174.0,2,4.0,2.4,35.0,3 MB SmartCache,32,16.0,2.0,21.3,64-bit,3.0,SmartCache
+Core,Desktop,205.0,4,4.0,3.2,95.0,6 MB SmartCache,32,32.0,2.0,21.0,64-bit,6.0,SmartCache
+Core,Mobile,205.0,2,4.0,1.6,17.0,3 MB L3,32,8.01,2.0,21.3,64-bit,3.0,L3
+Core,Desktop,205.0,4,4.0,3.3,95.0,6 MB SmartCache,32,32.0,2.0,21.0,64-bit,6.0,SmartCache
+Core,Desktop,205.0,4,4.0,3.3,95.0,6 MB SmartCache,32,32.0,2.0,21.0,64-bit,6.0,SmartCache
+Core,Desktop,205.0,4,4.0,2.7,65.0,6 MB SmartCache,32,32.0,2.0,21.0,64-bit,6.0,SmartCache
+Core,Desktop,205.0,4,4.0,2.3,45.0,6 MB SmartCache,32,32.0,2.0,21.0,64-bit,6.0,SmartCache
+Core,Mobile,236.0,2,4.0,2.5,35.0,3 MB SmartCache,32,16.6,2.0,21.3,64-bit,3.0,SmartCache
+Core,Embedded,250.0,2,4.0,2.5,35.0,3 MB SmartCache,32,16.6,2.0,21.3,64-bit,3.0,SmartCache
+Core,Mobile,250.0,2,4.0,2.5,35.0,3 MB SmartCache,32,16.0,2.0,21.3,64-bit,3.0,SmartCache
+Core,Mobile,269.0,2,4.0,2.6,35.0,3 MB SmartCache,32,16.0,2.0,21.3,64-bit,3.0,SmartCache
+Core,Mobile,269.0,2,4.0,1.4,17.0,3 MB SmartCache,32,8.01,2.0,21.3,64-bit,3.0,SmartCache
+Core,Desktop,235.0,4,4.0,3.4,95.0,6 MB SmartCache,32,32.0,2.0,21.0,64-bit,6.0,SmartCache
+Core,Desktop,261.0,4,8.0,3.4,95.0,8 MB SmartCache,32,32.0,2.0,21.0,64-bit,8.0,SmartCache
+Core,Mobile,261.0,2,4.0,1.7,17.0,3 MB L3,32,8.01,2.0,21.3,64-bit,3.0,L3
+Core,Desktop,261.0,4,8.0,3.4,95.0,8 MB SmartCache,32,32.0,2.0,21.0,64-bit,8.0,SmartCache
+Core,Desktop,261.0,4,8.0,2.8,65.0,8 MB SmartCache,32,32.0,2.0,21.0,64-bit,8.0,SmartCache
+Core,Embedded,280.0,2,4.0,1.5,17.0,4 MB SmartCache,32,16.6,2.0,25.6,64-bit,4.0,SmartCache
+Core,Mobile,280.0,2,4.0,1.5,17.0,4 MB SmartCache,32,8.01,2.0,21.3,64-bit,4.0,SmartCache
+Core,Mobile,280.0,2,4.0,2.7,35.0,4 MB SmartCache,32,16.0,2.0,21.3,64-bit,4.0,SmartCache
+Core,Mobile,280.0,4,8.0,2.0,45.0,6 MB SmartCache,32,16.0,2.0,21.3,64-bit,6.0,SmartCache
+Core,Mobile,280.0,2,4.0,2.1,25.0,4 MB SmartCache,32,8.01,2.0,21.3,64-bit,4.0,SmartCache
+Core,Mobile,280.0,4,8.0,2.0,45.0,6 MB SmartCache,32,16.0,2.0,21.3,64-bit,6.0,SmartCache
+Core,Mobile,280.0,2,4.0,1.7,17.0,4 MB L3,32,8.01,2.0,21.3,64-bit,4.0,L3
+Core,Mobile,280.0,2,4.0,2.8,35.0,4 MB SmartCache,32,16.0,2.0,21.3,64-bit,4.0,SmartCache
+Core,Mobile,280.0,2,4.0,2.3,25.0,4 MB SmartCache,32,8.01,2.0,21.3,64-bit,4.0,SmartCache
+Core,Embedded,306.0,2,4.0,2.2,25.0,4 MB SmartCache,32,16.6,2.0,25.6,64-bit,4.0,SmartCache
+Core,Mobile,306.0,2,4.0,1.6,17.0,4 MB SmartCache,32,8.01,2.0,21.3,64-bit,4.0,SmartCache
+Core,Mobile,306.0,4,8.0,2.2,45.0,6 MB SmartCache,32,16.0,2.0,21.3,64-bit,6.0,SmartCache
+Core,Mobile,306.0,4,8.0,2.2,45.0,6 MB SmartCache,32,32.0,2.0,21.3,64-bit,6.0,SmartCache
+Core,Mobile,306.0,2,4.0,1.8,17.0,4 MB L3,32,8.01,2.0,21.3,64-bit,4.0,L3
+Core,Desktop,306.0,4,8.0,3.5,95.0,8 MB SmartCache,32,32.0,2.0,21.0,64-bit,8.0,SmartCache
+Core,Embedded,295.0,4,8.0,2.1,45.0,6 MB SmartCache,32,16.6,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,295.0,4,8.0,2.1,45.0,6 MB SmartCache,32,16.6,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,295.0,4,8.0,2.2,45.0,6 MB SmartCache,32,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,378.0,4,8.0,2.4,45.0,6 MB SmartCache,32,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,568.0,4,8.0,2.5,45.0,8 MB SmartCache,32,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Core,Mobile,570.0,4,8.0,2.3,45.0,8 MB SmartCache,32,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Core,Mobile,225.0,2,4.0,2.4,35.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Embedded,293.0,2,4.0,2.5,25.0,4 MB L3,22,32.0,2.0,21.3,64-bit,4.0,L3
+Core,Mobile,225.0,2,4.0,2.5,35.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Embedded,199.0,2,4.0,2.4,35.0,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,199.0,2,4.0,2.6,35.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Desktop,117.0,2,4.0,3.2,55.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,225.0,2,4.0,1.8,17.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Embedded,221.0,2,4.0,1.6,17.0,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Desktop,114.5,2,4.0,3.3,55.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Desktop,117.0,2,4.0,2.8,35.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Desktop,134.0,2,4.0,3.3,55.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,225.0,2,4.0,1.9,17.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Desktop,117.0,2,4.0,3.4,55.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,117.0,2,4.0,1.4,13.0,3 MB,22,32.0,2.0,25.6,64-bit,3.0,Normal
+Core,Desktop,139.0,2,4.0,3.4,55.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Desktop,117.0,2,4.0,2.9,35.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Desktop,117.0,2,4.0,3.5,55.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,225.0,2,4.0,2.5,35.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Desktop,117.0,2,4.0,3.0,35.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,117.0,2,4.0,2.6,35.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,225.0,2,4.0,2.6,35.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,225.0,2,4.0,1.7,17.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,226.0,2,4.0,2.6,35.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,225.0,2,4.0,2.5,35.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Desktop,184.5,4,4.0,3.0,77.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,182.0,4,4.0,2.7,65.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,225.0,2,4.0,1.8,17.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,225.0,2,4.0,1.5,13.0,3 MB,22,32.0,2.0,25.6,64-bit,3.0,Normal
+Core,Desktop,184.5,4,4.0,3.1,77.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,184.5,4,4.0,2.8,65.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,226.0,2,4.0,2.7,35.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Desktop,177.0,4,4.0,3.1,69.0,6 MB SmartCache,22,32.23,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,267.5,2,4.0,2.8,35.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,225.0,2,4.0,1.8,17.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,267.5,2,4.0,2.9,35.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,267.5,2,4.0,1.9,17.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,267.5,2,4.0,1.5,13.0,3 MB,22,32.0,2.0,25.6,64-bit,3.0,Normal
+Core,Desktop,195.0,4,4.0,3.1,77.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,189.5,4,4.0,2.8,65.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,189.5,4,4.0,3.2,77.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,189.5,4,4.0,2.9,65.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,184.0,2,4.0,2.9,35.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Desktop,201.0,4,4.0,2.9,65.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,209.0,4,4.0,3.3,77.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,197.0,4,4.0,3.0,65.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,213.0,4,4.0,3.4,77.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,230.0,4,4.0,3.4,77.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,205.0,4,4.0,2.3,45.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,205.0,4,4.0,3.1,65.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Embedded,235.0,2,4.0,2.7,35.0,3 MB SmartCache,22,16.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Mobile,235.0,2,4.0,1.9,17.0,4 MB SmartCache,22,32.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Mobile,346.0,2,4.0,2.9,35.0,4 MB SmartCache,22,32.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Embedded,280.0,2,4.0,1.7,17.0,4 MB SmartCache,22,16.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Mobile,346.0,2,4.0,2.0,17.0,4 MB SmartCache,22,32.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Mobile,346.0,2,4.0,3.0,35.0,4 MB SmartCache,22,32.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Embedded,306.0,2,4.0,2.5,25.0,4 MB SmartCache,22,16.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Embedded,335.0,4,8.0,2.3,45.0,6 MB SmartCache,22,32.23,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,378.0,4,8.0,2.3,45.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,378.0,4,8.0,2.1,35.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Embedded,363.0,4,8.0,2.1,35.0,6 MB SmartCache,22,16.11,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,378.0,4,8.0,2.1,35.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Embedded,335.0,4,8.0,2.3,45.0,6 MB SmartCache,22,16.11,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,378.0,4,8.0,2.3,45.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,378.0,4,8.0,2.4,45.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,378.0,4,8.0,2.2,35.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,378.0,4,8.0,2.2,35.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,378.0,4,8.0,2.4,45.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,346.0,2,4.0,2.0,17.0,4 MB SmartCache,22,32.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Mobile,346.0,2,4.0,2.1,17.0,4 MB SmartCache,22,32.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Mobile,346.0,2,4.0,1.5,13.0,4 MB,22,32.0,2.0,25.6,64-bit,4.0,Normal
+Core,Mobile,378.0,4,8.0,2.6,45.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,288.5,4,8.0,3.4,77.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Core,Mobile,379.0,4,8.0,2.7,45.0,6 MB SmartCache,22,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Desktop,337.0,4,8.0,3.5,77.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Core,Desktop,299.5,4,8.0,3.1,65.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Core,Desktop,294.0,4,8.0,2.5,45.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Core,Mobile,568.0,4,8.0,2.7,45.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Core,Mobile,568.0,4,8.0,2.8,45.0,8 MB SmartCache,22,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Core,Mobile,568.0,4,8.0,2.0,55.0,8 MB SmartCache,45,8.0,2.0,21.0,64-bit,8.0,SmartCache
+Core,Mobile,568.0,4,8.0,2.13,55.0,8 MB SmartCache,45,8.0,2.0,21.0,64-bit,8.0,SmartCache
+Core,Desktop,990.0,4,8.0,3.2,130.0,8 MB SmartCache,45,24.0,3.0,25.6,64-bit,8.0,SmartCache
+Core,Desktop,1059.0,4,8.0,3.33,130.0,8 MB SmartCache,45,24.0,3.0,25.6,64-bit,8.0,SmartCache
+Core,Desktop,1059.0,6,12.0,3.33,130.0,12 MB SmartCache,32,24.0,3.0,25.6,64-bit,12.0,SmartCache
+Core,Desktop,1059.0,6,12.0,3.46,130.0,12 MB SmartCache,32,24.0,3.0,25.6,64-bit,12.0,SmartCache
+Core,Mobile,1059.0,4,8.0,2.5,55.0,8 MB SmartCache,32,32.0,2.0,25.6,64-bit,8.0,SmartCache
+Pentium,Server,129.0,2,4.0,2.2,25.0,3 MB,14,128.0,2.0,25.6,64-bit,3.0,Normal
+Pentium,Server,156.0,2,2.0,1.5,19.0,3 MB,14,128.0,2.0,25.6,64-bit,3.0,Normal
+Pentium,Server,194.0,4,8.0,1.6,25.0,6 MB,14,128.0,2.0,25.6,64-bit,6.0,Normal
+Pentium,Server,200.0,4,8.0,1.5,25.0,6 MB,14,128.0,2.0,25.6,64-bit,6.0,Normal
+Pentium,Desktop,64.0,2,2.0,2.9,55.0,3 MB SmartCache,22,32.0,2.0,21.0,64-bit,3.0,SmartCache
+Pentium,Desktop,64.0,2,2.0,3.0,55.0,3 MB SmartCache,22,32.0,2.0,21.0,64-bit,3.0,SmartCache
+Pentium,Desktop,64.0,2,2.0,2.5,35.0,3 MB SmartCache,22,32.0,2.0,21.0,64-bit,3.0,SmartCache
+Pentium,Desktop,64.0,2,2.0,2.6,35.0,3 MB SmartCache,22,32.0,2.0,21.0,64-bit,3.0,SmartCache
+Pentium,Desktop,64.0,2,2.0,2.6,35.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Pentium,Desktop,73.5,2,2.0,3.1,55.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Pentium,Desktop,73.5,2,2.0,2.7,35.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Pentium,Desktop,78.5,2,2.0,3.2,55.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Pentium,Desktop,93.0,2,2.0,3.3,55.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Pentium,Embedded,64.0,2,2.0,2.4,35.0,3 MB SmartCache,14,64.0,2.0,34.1,64-bit,3.0,SmartCache
+Pentium,Desktop,64.0,2,2.0,2.9,35.0,3 MB SmartCache,14,64.0,2.0,34.1,64-bit,3.0,SmartCache
+Pentium,Desktop,64.0,2,2.0,3.3,54.0,3 MB SmartCache,14,64.0,2.0,34.1,64-bit,3.0,SmartCache
+Pentium,Desktop,64.0,2,4.0,3.5,54.0,3 MB,14,64.0,2.0,25.6,64-bit,3.0,Normal
+Pentium,Desktop,89.5,2,2.0,3.6,51.0,3 MB SmartCache,14,64.0,2.0,34.1,64-bit,3.0,SmartCache
+Pentium,Desktop,78.5,2,2.0,3.5,51.0,3 MB SmartCache,14,64.0,2.0,34.1,64-bit,3.0,SmartCache
+Pentium,Desktop,75.0,2,2.0,3.0,35.0,3 MB SmartCache,14,64.0,2.0,34.1,64-bit,3.0,SmartCache
+Pentium,Desktop,64.0,2,4.0,2.9,35.0,3 MB,14,64.0,2.0,25.6,64-bit,3.0,Normal
+Pentium,Desktop,89.5,2,4.0,3.7,51.0,3 MB,14,64.0,2.0,25.6,64-bit,3.0,Normal
+Pentium,Desktop,78.5,2,4.0,3.6,51.0,3 MB,14,64.0,2.0,25.6,64-bit,3.0,Normal
+Pentium,Desktop,75.0,2,4.0,3.0,35.0,3 MB,14,64.0,2.0,25.6,64-bit,3.0,Normal
+Pentium,Desktop,59.0,2,2.0,3.0,53.0,3 MB SmartCache,22,32.0,2.0,21.3,64-bit,3.0,SmartCache
+Pentium,Desktop,59.0,2,2.0,3.1,53.0,3 MB SmartCache,22,32.0,2.0,21.3,64-bit,3.0,SmartCache
+Pentium,Desktop,64.0,2,2.0,2.6,35.0,3 MB SmartCache,22,32.0,2.0,21.3,64-bit,3.0,SmartCache
+Pentium,Desktop,64.0,2,2.0,2.7,35.0,3 MB SmartCache,22,32.0,2.0,21.3,64-bit,3.0,SmartCache
+Pentium,Desktop,57.0,2,2.0,3.2,53.0,3 MB SmartCache,22,32.0,2.0,21.3,64-bit,3.0,SmartCache
+Pentium,Desktop,72.0,2,2.0,3.2,53.0,3 MB,22,32.0,2.0,21.3,64-bit,3.0,Normal
+Pentium,Desktop,64.0,2,2.0,3.3,53.0,3 MB,22,32.0,2.0,21.3,64-bit,3.0,Normal
+Pentium,Desktop,64.0,2,2.0,2.8,35.0,3 MB SmartCache,22,32.0,2.0,21.3,64-bit,3.0,SmartCache
+Pentium,Desktop,64.0,2,2.0,2.9,35.0,3 MB,22,32.0,2.0,21.3,64-bit,3.0,Normal
+Pentium,Embedded,70.0,2,2.0,2.3,35.0,3 MB SmartCache,22,32.0,2.0,21.3,64-bit,3.0,SmartCache
+Pentium,Desktop,78.5,2,2.0,3.2,53.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Pentium,Desktop,75.0,2,2.0,2.7,35.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Pentium,Desktop,89.5,2,2.0,3.3,53.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Pentium,Desktop,78.5,2,2.0,3.3,53.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Pentium,Desktop,75.0,2,2.0,2.8,35.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Pentium,Desktop,78.5,2,2.0,3.4,53.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Pentium,Desktop,75.0,2,2.0,2.9,35.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Pentium,Desktop,78.5,2,2.0,3.5,53.0,3 MB SmartCache,22,32.0,2.0,25.6,64-bit,3.0,SmartCache
+Pentium,Desktop,75.0,2,2.0,3.0,35.0,3 MB,22,32.0,2.0,25.6,64-bit,3.0,Normal
+Pentium,Desktop,86.0,2,2.0,3.6,53.0,3 MB,22,32.0,2.0,25.6,64-bit,3.0,Normal
+Celeron,Embedded,86.0,2,2.0,1.5,25.0,2 MB SmartCache,22,32.0,2.0,25.6,64-bit,2.0,SmartCache
+Celeron,Mobile,75.0,2,2.0,2.0,37.0,2 MB SmartCache,22,32.0,2.0,25.6,64-bit,2.0,SmartCache
+Celeron,Mobile,107.0,2,2.0,1.4,15.0,2 MB SmartCache,22,16.0,2.0,25.6,64-bit,2.0,SmartCache
+Celeron,Mobile,107.0,2,2.0,1.4,15.0,2 MB SmartCache,22,16.0,2.0,25.6,64-bit,2.0,SmartCache
+Celeron,Mobile,75.0,2,2.0,2.2,37.0,2 MB SmartCache,22,32.0,2.0,25.6,64-bit,2.0,SmartCache
+Celeron,Mobile,75.0,2,2.0,1.1,11.5,2 MB SmartCache,22,16.0,2.0,25.6,64-bit,2.0,SmartCache
+Celeron,Mobile,107.0,2,2.0,1.6,15.0,2 MB SmartCache,22,16.0,2.0,25.6,64-bit,2.0,SmartCache
+Celeron,Mobile,107.0,2,2.0,1.6,15.0,2 MB SmartCache,22,16.0,2.0,25.6,64-bit,2.0,SmartCache
+Celeron,Mobile,75.0,2,2.0,1.9,35.0,2 MB,22,32.0,2.0,25.6,64-bit,2.0,Normal
+Celeron,Mobile,75.0,2,2.0,1.5,17.0,2 MB SmartCache,22,32.0,2.0,25.6,64-bit,2.0,SmartCache
+Celeron,Mobile,75.0,2,2.0,1.6,17.0,2 MB,22,32.0,2.0,25.6,64-bit,2.0,Normal
+Celeron,Mobile,75.0,2,2.0,1.0,10.0,2 MB,22,32.0,2.0,25.6,64-bit,2.0,Normal
+Celeron,Embedded,76.0,2,2.0,2.2,35.0,2 MB SmartCache,22,16.0,2.0,25.6,64-bit,2.0,SmartCache
+Celeron,Mobile,75.0,2,2.0,2.1,35.0,2 MB SmartCache,22,32.0,2.0,25.6,64-bit,2.0,SmartCache
+Celeron,Mobile,75.0,2,2.0,1.8,17.0,2 MB SmartCache,22,32.0,2.0,25.6,64-bit,2.0,SmartCache
+Celeron,Embedded,119.0,2,2.0,1.4,17.0,2 MB SmartCache,22,16.0,2.0,25.6,64-bit,2.0,SmartCache
+Celeron,Mobile,119.0,1,2.0,1.5,17.0,1.5 MB L3,32,16.0,2.0,21.3,64-bit,1.5,L3
+Celeron,Mobile,119.0,2,2.0,1.5,35.0,2 MB L3,32,16.0,2.0,21.3,64-bit,2.0,L3
+Celeron,Desktop,42.0,2,2.0,2.4,65.0,2 MB SmartCache,32,32.0,2.0,17.0,64-bit,2.0,SmartCache
+Celeron,Embedded,98.0,1,1.0,1.0,10.0,1 MB SmartCache,32,4.88,1.0,5.85,64-bit,1.0,SmartCache
+Celeron,Mobile,72.0,2,2.0,1.6,35.0,2 MB SmartCache,32,16.6,2.0,21.3,64-bit,2.0,SmartCache
+Celeron,Desktop,72.0,2,2.0,2.0,35.0,2 MB SmartCache,32,32.0,2.0,17.0,64-bit,2.0,SmartCache
+Celeron,Embedded,89.0,1,1.0,1.4,17.0,1.5 MB SmartCache,32,16.6,2.0,21.3,64-bit,1.5,SmartCache
+Celeron,Embedded,72.0,2,2.0,1.6,35.0,2 MB SmartCache,32,16.6,2.0,21.3,64-bit,2.0,SmartCache
+Celeron,Desktop,41.0,2,2.0,2.5,65.0,2 MB SmartCache,32,32.0,2.0,17.0,64-bit,2.0,SmartCache
+Celeron,Mobile,41.0,2,2.0,1.6,35.0,2 MB L3,32,16.0,2.0,21.3,64-bit,2.0,L3
+Celeron,Mobile,134.0,2,4.0,1.1,17.0,2 MB L3,32,16.0,2.0,21.3,64-bit,2.0,L3
+Celeron,Desktop,134.0,2,2.0,2.1,35.0,2 MB SmartCache,32,32.0,2.0,17.0,64-bit,2.0,SmartCache
+Celeron,Mobile,134.0,2,2.0,1.7,35.0,2 MB,32,16.0,2.0,21.3,64-bit,2.0,Normal
+Celeron,Embedded,111.0,2,2.0,1.1,17.0,2 MB SmartCache,32,16.6,2.0,21.3,64-bit,2.0,SmartCache
+Celeron,Desktop,42.0,2,2.0,2.6,65.0,2 MB SmartCache,32,32.0,2.0,17.0,64-bit,2.0,SmartCache
+Celeron,Mobile,42.0,2,2.0,1.8,35.0,2 MB L3,32,16.0,2.0,21.3,64-bit,2.0,L3
+Celeron,Mobile,42.0,2,2.0,1.2,17.0,2 MB L3,32,16.0,2.0,21.3,64-bit,2.0,L3
+Celeron,Desktop,42.0,2,2.0,2.2,35.0,2 MB SmartCache,32,32.0,2.0,17.0,64-bit,2.0,SmartCache
+Celeron,Desktop,52.0,2,2.0,2.7,65.0,2 MB SmartCache,32,32.0,2.0,17.0,64-bit,2.0,SmartCache
+Celeron,Mobile,52.0,2,2.0,1.3,17.0,2 MB L3,32,16.0,2.0,21.3,64-bit,2.0,L3
+Celeron,Mobile,86.0,2,2.0,1.9,35.0,2 MB L3,32,16.0,2.0,21.3,64-bit,2.0,L3
+Celeron,Mobile,86.0,1,1.0,1.6,35.0,1.5 MB L3,32,16.0,2.0,21.3,64-bit,1.5,L3
+Celeron,Desktop,86.0,1,1.0,1.6,35.0,1 MB SmartCache,32,32.0,2.0,17.0,64-bit,1.0,SmartCache
+Celeron,Mobile,52.0,2,2.0,1.4,17.0,2 MB L3,32,16.0,2.0,21.3,64-bit,2.0,L3
+Celeron,Mobile,52.0,1,1.0,1.7,35.0,1.5 MB L3,32,16.0,2.0,21.3,64-bit,1.5,L3
+Celeron,Desktop,37.0,1,2.0,1.8,35.0,1.5 MB SmartCache,32,32.0,2.0,17.0,64-bit,1.5,SmartCache
+Celeron,Desktop,37.0,1,2.0,1.9,35.0,1.5 MB SmartCache,32,32.0,2.0,17.0,64-bit,1.5,SmartCache
+Celeron,Mobile,37.0,2,2.0,1.5,17.0,2 MB L3,32,16.0,2.0,21.3,64-bit,2.0,L3
+Celeron,Embedded,90.0,1,2.0,1.3,10.0,1.5 MB L3,32,16.0,1.0,21.3,64-bit,1.5,L3
+Celeron,Mobile,90.0,2,2.0,2.0,35.0,2 MB SmartCache,32,8.0,2.0,17.1,64-bit,2.0,SmartCache
+Celeron,Mobile,134.0,2,2.0,1.2,18.0,2 MB SmartCache,32,8.0,2.0,12.8,64-bit,2.0,SmartCache
+Celeron,Desktop,37.0,1,2.0,2.0,35.0,1.5 MB SmartCache,32,32.0,2.0,17.0,64-bit,1.5,SmartCache
+Celeron,Mobile,37.0,1,1.0,1.3,17.0,1.5 MB L3,32,16.0,2.0,21.3,64-bit,1.5,L3
+Celeron,Mobile,105.0,2,2.0,1.06,18.0,2 MB,32,8.0,2.0,17.1,64-bit,2.0,Normal
+Celeron,Mobile,68.0,2,2.0,1.86,35.0,2 MB SmartCache,32,8.0,2.0,17.1,64-bit,2.0,SmartCache
+Celeron,Embedded,95.0,1,1.0,1.5,17.0,1 MB SmartCache,22,16.0,2.0,25.6,64-bit,1.0,SmartCache
+Celeron,Mobile,95.0,1,1.0,1.4,17.0,1.5 MB L3,32,16.0,2.0,21.3,64-bit,1.5,L3
+Celeron,Mobile,95.0,2,2.0,1.06,18.0,2 MB SmartCache,32,8.0,2.0,12.8,64-bit,2.0,SmartCache
+Celeron,Mobile,68.0,2,2.0,1.86,35.0,2 MB SmartCache,32,8.0,2.0,17.1,64-bit,2.0,SmartCache
+Xeon,Server,311.0,8,8.0,1.7,85.0,11 MB L3,14,768.0,6.0,115.2,64-bit,11.0,L3
+Xeon,Server,422.0,8,16.0,1.8,85.0,11 MB L3,14,768.0,6.0,115.2,64-bit,11.0,L3
+Xeon,Server,501.0,8,16.0,2.0,70.0,11 MB L3,14,768.0,6.0,115.2,64-bit,11.0,L3
+Xeon,Server,506.0,8,16.0,2.1,85.0,11 MB L3,14,768.0,6.0,115.2,64-bit,11.0,L3
+Xeon,Server,478.0,4,8.0,2.6,85.0,8.25 MB L3,14,768.0,6.0,115.2,64-bit,8.25,L3
+Xeon,Server,773.0,10,20.0,2.2,85.0,13.75 MB L3,14,768.0,6.0,115.2,64-bit,13.75,L3
+Xeon,Server,699.0,10,20.0,2.2,85.0,13.75 MB L3,14,768.0,6.0,115.2,64-bit,13.75,L3
+Xeon,Server,1007.0,12,24.0,2.1,85.0,16.5 MB L3,14,768.0,6.0,115.2,64-bit,16.5,L3
+Xeon,Server,1007.0,12,24.0,2.1,85.0,16.5 MB L3,14,768.0,6.0,115.2,64-bit,16.5,L3
+Xeon,Server,1221.0,10,20.0,2.4,85.0,13.75 MB L3,14,768.0,6.0,115.2,64-bit,13.75,L3
+Xeon,Server,1273.0,12,24.0,2.3,105.0,16.5 MB L3,14,768.0,6.0,115.2,64-bit,16.5,L3
+Xeon,Server,1273.0,14,28.0,1.9,85.0,19.25 MB L3,14,768.0,6.0,115.2,64-bit,19.25,L3
+Xeon,Server,1558.0,14,28.0,2.2,105.0,19.25 MB L3,14,768.0,6.0,115.2,64-bit,19.25,L3
+Xeon,Server,1224.0,4,8.0,3.6,105.0,16.5 MB L3,14,768.0,6.0,115.2,64-bit,16.5,L3
+Xeon,Server,1727.0,14,28.0,2.2,105.0,19.25 MB L3,14,768.0,6.0,115.2,64-bit,19.25,L3
+Xeon,Server,1776.0,12,24.0,2.6,125.0,19.25 MB L3,14,768.0,6.0,115.2,64-bit,19.25,L3
+Xeon,Server,1931.0,12,24.0,2.6,135.0,19.25 MB L3,14,768.0,6.0,115.2,64-bit,19.25,L3
+Xeon,Server,1865.0,12,24.0,2.6,125.0,19.25 MB L3,14,768.0,6.0,115.2,64-bit,19.25,L3
+Xeon,Server,1694.0,6,12.0,3.4,115.0,19.25 MB L3,14,768.0,6.0,115.2,64-bit,19.25,L3
+Xeon,Server,1897.0,16,32.0,2.1,125.0,22 MB L3,14,768.0,6.0,115.2,64-bit,22.0,L3
+Xeon,Server,2049.0,16,32.0,2.1,135.0,22 MB L3,14,768.0,6.0,115.2,64-bit,22.0,L3
+Xeon,Server,1988.0,16,32.0,2.1,125.0,22 MB L3,14,768.0,6.0,115.2,64-bit,22.0,L3
+Xeon,Server,2111.0,14,28.0,2.6,140.0,19.25 MB L3,14,768.0,6.0,115.2,64-bit,19.25,L3
+Xeon,Server,5217.0,8,16.0,3.2,130.0,24.75 MB L3,14,1536.0,6.0,115.2,64-bit,24.75,L3
+Xeon,Server,2217.0,8,16.0,3.2,130.0,24.75 MB L3,14,768.0,6.0,115.2,64-bit,24.75,L3
+Xeon,Server,2460.0,12,24.0,3.0,150.0,24.75 MB L3,14,768.0,6.0,115.2,64-bit,24.75,L3
+Xeon,Server,2615.0,20,40.0,2.0,125.0,27.5 MB L3,14,768.0,6.0,115.2,64-bit,27.5,L3
+Xeon,Server,2767.0,20,40.0,2.0,135.0,27.5 MB L3,14,768.0,6.0,115.2,64-bit,27.5,L3
+Xeon,Server,2742.0,20,40.0,2.0,125.0,27.5 MB L3,14,768.0,6.0,115.2,64-bit,27.5,L3
+Xeon,Server,2448.0,18,36.0,2.3,140.0,24.75 MB L3,14,768.0,6.0,115.2,64-bit,24.75,L3
+Xeon,Server,5448.0,18,36.0,2.3,140.0,24.75 MB L3,14,1536.0,6.0,115.2,64-bit,24.75,L3
+Xeon,Server,2949.0,16,32.0,2.6,150.0,22 MB L3,14,768.0,6.0,115.2,64-bit,22.0,L3
+Xeon,Server,5949.0,16,32.0,2.6,150.0,22 MB L3,14,1536.0,6.0,115.2,64-bit,22.0,L3
+Xeon,Server,2925.0,8,16.0,3.5,150.0,24.75 MB L3,14,768.0,6.0,115.2,64-bit,24.75,L3
+Xeon,Server,3101.0,16,32.0,2.6,160.0,22 MB L3,14,768.0,6.0,115.2,64-bit,22.0,L3
+Xeon,Server,3286.0,12,24.0,3.2,165.0,24.75 MB L3,14,768.0,6.0,115.2,64-bit,24.75,L3
+Xeon,Server,3075.0,20,40.0,2.4,150.0,27.5 MB L3,14,768.0,6.0,115.2,64-bit,27.5,L3
+Xeon,Server,3227.0,20,40.0,2.4,160.0,27.5 MB L3,14,768.0,6.0,115.2,64-bit,27.5,L3
+Xeon,Server,3358.0,18,36.0,2.7,165.0,24.75 MB L3,14,768.0,6.0,115.2,64-bit,24.75,L3
+Xeon,Server,3658.0,22,44.0,2.1,140.0,30.25 MB L3,14,768.0,6.0,115.2,64-bit,30.25,L3
+Xeon,Server,3543.0,18,36.0,3.0,200.0,24.75 MB L3,14,768.0,6.0,115.2,64-bit,24.75,L3
+Xeon,Server,3115.0,16,32.0,2.0,125.0,22 MB L3,14,768.0,6.0,115.2,64-bit,22.0,L3
+Xeon,Server,7007.0,4,8.0,3.6,105.0,16.5 MB L3,14,768.0,6.0,115.2,64-bit,16.5,L3
+Xeon,Server,7007.0,12,24.0,3.0,150.0,24.75 MB L3,14,768.0,6.0,115.2,64-bit,24.75,L3
+Xeon,Server,4705.0,24,48.0,2.1,150.0,33 MB L3,14,768.0,6.0,115.2,64-bit,33.0,L3
+Xeon,Server,4856.0,24,48.0,2.1,160.0,33 MB L3,14,768.0,6.0,115.2,64-bit,33.0,L3
+Xeon,Server,4936.0,24,48.0,2.1,150.0,33 MB L3,14,768.0,6.0,115.2,64-bit,33.0,L3
+Xeon,Server,7704.0,24,48.0,2.1,150.0,33 MB L3,14,1536.0,6.0,115.2,64-bit,33.0,L3
+Xeon,Server,6117.0,26,52.0,2.0,150.0,35.75 MB L3,14,768.0,6.0,115.2,64-bit,35.75,L3
+Xeon,Server,5890.0,24,48.0,2.7,205.0,33 MB L3,14,768.0,6.0,115.2,64-bit,33.0,L3
+Xeon,Server,7408.0,26,52.0,2.1,165.0,35.75 MB L3,14,768.0,6.0,115.2,64-bit,35.75,L3
+Xeon,Server,10409.0,26,52.0,2.1,165.0,35.75 MB L3,14,1536.0,6.0,115.2,64-bit,35.75,L3
+Xeon,Server,8719.0,28,56.0,2.1,165.0,38.5 MB L3,14,768.0,6.0,115.2,64-bit,38.5,L3
+Xeon,Server,8719.0,28,56.0,2.1,173.0,38.5 MB L3,14,768.0,6.0,115.2,64-bit,38.5,L3
+Xeon,Server,11722.0,28,56.0,2.1,165.0,38.5 MB L3,14,1536.0,6.0,115.2,64-bit,38.5,L3
+Xeon,Server,10009.0,28,56.0,2.5,205.0,38.5 MB L3,14,768.0,6.0,115.2,64-bit,38.5,L3
+Xeon,Server,13011.0,28,56.0,2.5,205.0,38.5 MB L3,14,1536.0,6.0,115.2,64-bit,38.5,L3
+Xeon,Server,2170.0,14,28.0,2.0,115.0,35 MB,14,3143.68,4.0,85.0,64-bit,35.0,Normal
+Xeon,Server,1502.0,10,20.0,2.0,115.0,25 MB,14,3143.68,4.0,85.0,64-bit,25.0,Normal
+Xeon,Server,3003.0,16,32.0,2.1,115.0,40 MB,14,3143.68,4.0,85.0,64-bit,40.0,Normal
+Xeon,Server,4061.0,18,36.0,2.2,140.0,45 MB,14,3143.68,4.0,85.0,64-bit,45.0,Normal
+Xeon,Server,4672.0,18,36.0,2.4,165.0,45 MB,14,3143.68,4.0,85.0,64-bit,45.0,Normal
+Xeon,Server,4672.0,20,40.0,2.1,140.0,50 MB,14,3143.68,4.0,85.0,64-bit,50.0,Normal
+Xeon,Server,5895.0,22,44.0,2.2,150.0,55 MB,14,3143.68,4.0,85.0,64-bit,55.0,Normal
+Xeon,Server,7174.0,24,48.0,2.2,165.0,60 MB,14,3143.68,4.0,85.0,64-bit,60.0,Normal
+Xeon,Server,6841.0,10,20.0,2.8,165.0,60 MB,14,3143.68,4.0,85.0,64-bit,60.0,Normal
+Xeon,Server,6841.0,4,8.0,3.2,140.0,60 MB,14,3143.68,4.0,85.0,64-bit,60.0,Normal
+Xeon,Server,8898.0,24,48.0,2.4,165.0,60 MB,14,3143.68,4.0,85.0,64-bit,60.0,Normal
+Xeon,Server,2170.0,12,24.0,2.1,115.0,30 MB Last Level Cache,22,1576.96,4.0,85.0,64-bit,30.0,Last Level Cache
+Xeon,Server,1502.0,10,20.0,1.9,115.0,25 MB Last Level Cache,22,1576.96,4.0,85.0,64-bit,25.0,Last Level Cache
+Xeon,Server,3003.0,14,28.0,2.2,115.0,35 MB Last Level Cache,22,1576.96,4.0,85.0,64-bit,35.0,Last Level Cache
+Xeon,Server,4061.0,16,32.0,2.2,140.0,40 MB Last Level Cache,22,1576.96,4.0,85.0,64-bit,40.0,Last Level Cache
+Xeon,Server,4672.0,16,32.0,2.5,165.0,45 MB,22,1576.96,4.0,85.0,64-bit,45.0,Normal
+Xeon,Server,4672.0,18,36.0,2.1,140.0,45 MB Last Level Cache,22,1576.96,4.0,85.0,64-bit,45.0,Last Level Cache
+Xeon,Server,5895.0,18,36.0,2.3,150.0,45 MB Last Level Cache,22,1576.96,4.0,85.0,64-bit,45.0,Last Level Cache
+Xeon,Server,6063.0,18,36.0,2.0,115.0,45 MB Last Level Cache,22,1576.96,4.0,85.0,64-bit,45.0,Last Level Cache
+Xeon,Server,7174.0,18,36.0,2.5,165.0,45 MB Last Level Cache,22,1576.96,4.0,85.0,64-bit,45.0,Last Level Cache
+Xeon,Server,6841.0,10,20.0,2.8,165.0,45 MB Last Level Cache,22,1576.96,4.0,85.0,64-bit,45.0,Last Level Cache
+Xeon,Server,6841.0,4,8.0,3.2,140.0,45 MB Last Level Cache,22,1576.96,4.0,85.0,64-bit,45.0,Last Level Cache
+Xeon,Server,4227.0,15,30.0,2.3,130.0,30 MB,22,1576.96,4.0,85.0,64-bit,30.0,Normal
+Xeon,Server,5339.0,15,30.0,2.5,130.0,37.5 MB,22,1576.96,4.0,85.0,64-bit,37.5,Normal
+Xeon,Server,6451.0,15,30.0,2.8,155.0,37.5 MB,22,1576.96,4.0,85.0,64-bit,37.5,Normal
+Xeon,Server,1223.0,6,12.0,1.9,105.0,12 MB,22,1576.96,4.0,68.0,64-bit,12.0,Normal
+Xeon,Server,1446.0,8,16.0,2.0,105.0,16 MB,22,1576.96,4.0,68.0,64-bit,16.0,Normal
+Xeon,Server,2059.0,10,20.0,2.2,105.0,20 MB,22,1576.96,4.0,68.0,64-bit,20.0,Normal
+Xeon,Server,2837.0,12,24.0,2.3,105.0,24 MB,22,1576.96,4.0,68.0,64-bit,24.0,Normal
+Xeon,Server,3838.0,12,24.0,2.6,130.0,30 MB,22,1576.96,4.0,85.0,64-bit,30.0,Normal
+Xeon,Server,4394.0,15,30.0,2.3,130.0,30 MB,22,1576.96,4.0,85.0,64-bit,30.0,Normal
+Xeon,Server,5506.0,15,30.0,2.5,130.0,37.5 MB,22,1576.96,4.0,85.0,64-bit,37.5,Normal
+Xeon,Server,6619.0,15,30.0,2.8,155.0,37.5 MB,22,1576.96,4.0,85.0,64-bit,37.5,Normal
+Xeon,Server,6841.0,6,12.0,3.4,155.0,37.5 MB,22,1576.96,4.0,85.0,64-bit,37.5,Normal
+Xeon,Server,6841.0,10,20.0,3.2,155.0,37.5 MB,22,1576.96,4.0,85.0,64-bit,37.5,Normal
+Xeon,Server,6841.0,15,30.0,2.8,155.0,37.5 MB,22,1576.96,4.0,85.0,64-bit,37.5,Normal
+Xeon,Server,5729.0,15,30.0,2.2,105.0,37.5 MB,22,1576.96,4.0,85.0,64-bit,37.5,Normal
+Xeon,Server,5729.0,15,30.0,2.5,130.0,37.5 MB,22,1576.96,4.0,85.0,64-bit,37.5,Normal
+Xeon,Server,4616.0,15,30.0,2.3,130.0,30 MB,22,1576.96,4.0,85.0,64-bit,30.0,Normal
+Xeon,Server,3838.0,12,12.0,3.0,130.0,30 MB,22,1576.96,4.0,85.0,64-bit,30.0,Normal
+Xeon,Server,3059.0,12,24.0,2.3,105.0,24 MB,22,1576.96,4.0,68.0,64-bit,24.0,Normal
+Xeon,Server,1334.0,8,16.0,2.0,105.0,18 MB SmartCache,32,1044.48,4.0,68.0,64-bit,18.0,SmartCache
+Xeon,Server,1779.0,8,16.0,2.13,105.0,24 MB SmartCache,32,1044.48,4.0,68.0,64-bit,24.0,SmartCache
+Xeon,Server,2558.0,10,20.0,2.0,130.0,24 MB SmartCache,32,1044.48,4.0,68.0,64-bit,24.0,SmartCache
+Xeon,Server,3670.0,10,20.0,2.26,130.0,24 MB SmartCache,32,1044.48,4.0,68.0,64-bit,24.0,SmartCache
+Xeon,Server,4227.0,10,20.0,2.4,130.0,30 MB SmartCache,32,1044.48,4.0,68.0,64-bit,30.0,SmartCache
+Xeon,Server,890.0,6,12.0,1.86,95.0,18 MB SmartCache,32,2099.2,4.0,68.0,64-bit,18.0,SmartCache
+Xeon,Server,1446.0,8,16.0,2.0,105.0,18 MB SmartCache,32,2099.2,4.0,68.0,64-bit,18.0,SmartCache
+Xeon,Server,2059.0,8,16.0,2.13,105.0,24 MB SmartCache,32,2099.2,4.0,68.0,64-bit,24.0,SmartCache
+Xeon,Server,2837.0,10,20.0,2.0,130.0,24 MB SmartCache,32,2099.2,4.0,68.0,64-bit,24.0,SmartCache
+Xeon,Server,3838.0,10,20.0,2.26,130.0,24 MB SmartCache,32,2099.2,4.0,68.0,64-bit,24.0,SmartCache
+Xeon,Server,4394.0,10,20.0,2.4,130.0,30 MB SmartCache,32,2099.2,4.0,68.0,64-bit,30.0,SmartCache
+Xeon,Server,2280.0,8,16.0,2.13,105.0,24 MB SmartCache,32,4198.4,4.0,68.0,64-bit,24.0,SmartCache
+Xeon,Server,2280.0,8,8.0,2.66,130.0,24 MB SmartCache,32,4198.4,4.0,68.0,64-bit,24.0,SmartCache
+Xeon,Server,3059.0,10,20.0,2.0,130.0,24 MB SmartCache,32,4198.4,4.0,68.0,64-bit,24.0,SmartCache
+Xeon,Server,4061.0,10,20.0,2.26,130.0,24 MB SmartCache,32,4198.4,4.0,68.0,64-bit,24.0,SmartCache
+Xeon,Server,4172.0,10,20.0,2.13,105.0,30 MB SmartCache,32,4198.4,4.0,68.0,64-bit,30.0,SmartCache
+Xeon,Server,4616.0,10,20.0,2.4,130.0,30 MB SmartCache,32,4198.4,4.0,68.0,64-bit,30.0,SmartCache
+Core,Mobile,393.0,2,4.0,2.6,15.0,4 MB,14,16.0,2.0,25.6,64-bit,4.0,Normal
+Core,Mobile,426.0,2,4.0,2.2,15.0,4 MB,14,16.0,2.0,25.6,64-bit,4.0,Normal
+Core,Desktop,371.5,4,8.0,3.3,65.0,6 MB,14,32.0,2.0,25.6,64-bit,6.0,Normal
+Core,Desktop,348.0,4,8.0,3.3,65.0,6 MB,14,32.0,2.0,29.86,64-bit,6.0,Normal
+Core,Mobile,378.0,4,8.0,2.7,47.0,6 MB,14,32.0,2.0,25.6,64-bit,6.0,Normal
+Core,Embedded,378.0,4,8.0,2.6,47.0,6 MB SmartCache,14,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,434.0,4,8.0,2.5,47.0,6 MB,14,32.0,2.0,25.6,64-bit,6.0,Normal
+Core,Embedded,435.0,4,8.0,2.7,47.0,6 MB SmartCache,14,32.0,2.0,25.6,64-bit,6.0,SmartCache
+Core,Mobile,434.0,4,8.0,2.7,47.0,6 MB,14,32.0,2.0,25.6,64-bit,6.0,Normal
+Core,Mobile,623.0,4,8.0,2.9,47.0,6 MB,14,32.0,2.0,25.6,64-bit,6.0,Normal
+Core,Mobile,393.0,2,4.0,2.4,15.0,4 MB,14,16.0,2.0,25.6,64-bit,4.0,Normal
+Core,Mobile,281.0,2,4.0,0.9,4.5,4 MB SmartCache,14,16.0,2.0,29.8,64-bit,4.0,SmartCache
+Core,Desktop,117.0,2,4.0,3.6,54.0,3 MB,14,64.0,2.0,34.1,64-bit,3.0,Normal
+Core,Mobile,304.0,2,4.0,3.1,28.0,4 MB SmartCache,14,32.0,2.0,34.1,64-bit,4.0,SmartCache
+Core,Mobile,304.0,2,4.0,2.9,28.0,4 MB SmartCache,14,32.0,2.0,34.1,64-bit,4.0,SmartCache
+Core,Mobile,281.0,2,4.0,1.0,4.5,4 MB SmartCache,14,16.0,2.0,29.8,64-bit,4.0,SmartCache
+Core,Mobile,225.0,2,4.0,3.0,35.0,3 MB,14,64.0,2.0,34.1,64-bit,3.0,Normal
+Core,Mobile,281.0,2,4.0,2.4,15.0,3 MB SmartCache,14,32.0,2.0,34.1,64-bit,3.0,SmartCache
+Core,Mobile,281.0,2,4.0,2.8,28.0,3 MB,14,32.0,2.0,34.1,64-bit,3.0,Normal
+Core,Desktop,117.0,2,4.0,3.9,51.0,3 MB SmartCache,14,64.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Embedded,225.0,2,4.0,2.9,35.0,3 MB,14,64.0,2.0,34.1,64-bit,3.0,Normal
+Core,Desktop,117.0,2,4.0,3.4,35.0,3 MB SmartCache,14,64.0,2.0,25.6,64-bit,3.0,SmartCache
+Core,Desktop,117.0,2,4.0,3.4,35.0,3 MB SmartCache,14,64.0,2.0,34.1,64-bit,3.0,SmartCache
+Core,Desktop,117.0,2,4.0,3.9,54.0,3 MB SmartCache,14,64.0,2.0,34.1,64-bit,3.0,SmartCache
+Core,Embedded,225.0,2,4.0,2.1,25.0,3 MB,14,64.0,2.0,34.1,64-bit,3.0,Normal
+Core,Mobile,225.0,2,4.0,2.7,15.0,3 MB SmartCache,14,32.0,2.0,34.1,64-bit,3.0,SmartCache
+Core,Desktop,142.5,2,4.0,3.5,35.0,4 MB SmartCache,14,64.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Desktop,142.5,2,4.0,4.0,51.0,4 MB SmartCache,14,64.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Desktop,153.0,2,4.0,4.1,51.0,4 MB SmartCache,14,64.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Desktop,173.5,2,4.0,4.2,60.0,4 MB SmartCache,14,64.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Mobile,281.0,2,4.0,1.1,4.5,4 MB SmartCache,14,16.0,2.0,29.8,64-bit,4.0,SmartCache
+Core,Mobile,393.0,2,4.0,2.5,15.0,4 MB SmartCache,14,32.0,2.0,34.1,64-bit,4.0,SmartCache
+Core,Mobile,393.0,2,4.0,2.2,15.0,4 MB SmartCache,14,32.0,2.0,34.1,64-bit,4.0,SmartCache
+Core,Mobile,393.0,2,4.0,3.3,28.0,4 MB SmartCache,14,32.0,2.0,34.1,64-bit,4.0,SmartCache
+Core,Mobile,393.0,2,4.0,2.6,15.0,4 MB SmartCache,14,32.0,2.0,34.1,64-bit,4.0,SmartCache
+Core,Mobile,415.0,2,4.0,2.2,15.0,4 MB SmartCache,14,32.0,2.0,34.1,64-bit,4.0,SmartCache
+Core,Mobile,415.0,2,4.0,2.4,15.0,4 MB SmartCache,14,32.0,2.0,34.1,64-bit,4.0,SmartCache
+Core,Mobile,378.0,4,8.0,2.6,45.0,6 MB SmartCache,14,64.0,2.0,34.1,64-bit,6.0,SmartCache
+Core,Mobile,434.0,4,8.0,2.6,45.0,6 MB SmartCache,14,64.0,2.0,34.1,64-bit,6.0,SmartCache
+Core,Desktop,307.5,4,8.0,3.4,65.0,8 MB SmartCache,14,64.0,2.0,34.1,64-bit,8.0,SmartCache
+Core,Embedded,303.0,4,8.0,2.4,35.0,8 MB SmartCache,14,64.0,2.0,34.1,64-bit,8.0,SmartCache
+Core,Desktop,303.0,4,8.0,2.8,35.0,8 MB SmartCache,14,64.0,2.0,34.1,64-bit,8.0,SmartCache
+Core,Desktop,344.5,4,8.0,4.0,91.0,8 MB SmartCache,14,64.0,2.0,34.1,64-bit,8.0,SmartCache
+Core,Desktop,344.5,4,8.0,3.3,65.0,8 MB,14,64.0,2.0,34.1,64-bit,8.0,Normal
+Core,Embedded,378.0,4,8.0,2.8,45.0,8 MB SmartCache,14,64.0,2.0,34.1,64-bit,8.0,SmartCache
+Core,Mobile,378.0,4,8.0,2.7,45.0,8 MB SmartCache,14,64.0,2.0,34.1,64-bit,8.0,SmartCache
+Core,Mobile,378.0,4,8.0,2.7,45.0,8 MB SmartCache,14,64.0,2.0,34.1,64-bit,8.0,SmartCache
+Core,Embedded,378.0,4,8.0,2.0,25.0,8 MB SmartCache,14,64.0,2.0,34.1,64-bit,8.0,SmartCache
+Core,Mobile,434.0,4,8.0,2.7,45.0,8 MB SmartCache,14,64.0,2.0,34.1,64-bit,8.0,SmartCache
+Core,Mobile,568.0,4,8.0,2.9,45.0,8 MB SmartCache,14,64.0,2.0,34.1,64-bit,8.0,SmartCache
+Core,Mobile,623.0,4,8.0,2.8,45.0,8 MB SmartCache,14,64.0,2.0,34.1,64-bit,8.0,SmartCache
+Core,Mobile,304.0,2,4.0,1.8,15.0,4 MB SmartCache,14,32.0,2.0,34.1,64-bit,4.0,SmartCache
+Core,Mobile,281.0,2,4.0,2.3,15.0,3 MB SmartCache,14,32.0,2.0,34.1,64-bit,3.0,SmartCache
+Core,Mobile,281.0,2,4.0,2.4,15.0,3 MB SmartCache,14,32.0,2.0,34.1,64-bit,3.0,SmartCache
+Core,Mobile,250.0,4,4.0,2.3,45.0,6 MB SmartCache,14,64.0,2.0,34.1,64-bit,6.0,SmartCache
+Core,Mobile,306.0,4,4.0,2.3,45.0,6 MB SmartCache,14,64.0,2.0,34.1,64-bit,6.0,SmartCache
+Core,Mobile,304.0,2,4.0,2.0,15.0,4 MB SmartCache,14,32.0,2.0,34.1,64-bit,4.0,SmartCache
+Core,Embedded,250.0,4,4.0,1.9,25.0,6 MB SmartCache,14,64.0,2.0,34.1,64-bit,6.0,SmartCache
+Core,Mobile,250.0,4,4.0,2.6,45.0,6 MB SmartCache,14,64.0,2.0,34.1,64-bit,6.0,SmartCache
+Core,Embedded,250.0,4,4.0,2.7,45.0,6 MB SmartCache,14,64.0,2.0,34.1,64-bit,6.0,SmartCache
+Core,Desktop,182.0,4,4.0,2.2,35.0,6 MB SmartCache,14,64.0,2.0,34.1,64-bit,6.0,SmartCache
+Core,Desktop,184.5,4,4.0,2.7,65.0,6 MB SmartCache,14,64.0,2.0,34.1,64-bit,6.0,SmartCache
+Core,Desktop,184.5,4,4.0,2.8,65.0,6 MB,14,64.0,2.0,34.1,64-bit,6.0,Normal
+Core,Embedded,192.0,4,4.0,2.3,35.0,6 MB SmartCache,14,64.0,2.0,34.1,64-bit,6.0,SmartCache
+Core,Desktop,192.0,4,4.0,2.5,35.0,6 MB SmartCache,14,64.0,2.0,34.1,64-bit,6.0,SmartCache
+Core,Desktop,197.0,4,4.0,3.2,65.0,6 MB SmartCache,14,64.0,2.0,34.1,64-bit,6.0,SmartCache
+Core,Desktop,197.0,4,4.0,2.8,65.0,6 MB,14,64.0,2.0,34.1,64-bit,6.0,Normal
+Core,Desktop,213.0,4,4.0,2.7,35.0,6 MB SmartCache,14,64.0,2.0,34.1,64-bit,6.0,SmartCache
+Core,Desktop,242.5,4,4.0,3.5,91.0,6 MB SmartCache,14,64.0,2.0,34.1,64-bit,6.0,SmartCache
+Core,Desktop,242.5,4,4.0,3.2,65.0,6 MB,14,64.0,2.0,34.1,64-bit,6.0,Normal
+Core,Desktop,218.5,4,4.0,3.3,65.0,6 MB SmartCache,14,64.0,2.0,34.1,64-bit,6.0,SmartCache
+Core,Mobile,281.0,2,4.0,2.0,15.0,3 MB SmartCache,14,32.0,2.0,34.1,64-bit,3.0,SmartCache
+Core,Embedded,117.0,2,4.0,2.7,35.0,4 MB SmartCache,14,64.0,2.0,34.1,64-bit,4.0,SmartCache
+Core,Desktop,117.0,2,4.0,3.2,35.0,3 MB SmartCache,14,64.0,2.0,34.1,64-bit,3.0,SmartCache
+Core,Desktop,117.0,2,4.0,3.7,51.0,3 MB SmartCache,14,64.0,2.0,34.1,64-bit,3.0,SmartCache
+Core,Mobile,304.0,2,4.0,2.7,28.0,3 MB SmartCache,14,32.0,2.0,34.1,64-bit,3.0,SmartCache
+Core,Mobile,304.0,2,4.0,2.4,28.0,3 MB SmartCache,14,32.0,2.0,34.1,64-bit,3.0,SmartCache
+Core,Embedded,225.0,2,4.0,1.9,25.0,3 MB SmartCache,14,64.0,2.0,34.1,64-bit,3.0,SmartCache
+Core,Mobile,281.0,2,4.0,2.3,15.0,3 MB SmartCache,14,32.0,2.0,34.1,64-bit,3.0,SmartCache
+Core,Mobile,225.0,2,4.0,2.7,35.0,3 MB SmartCache,14,64.0,2.0,34.1,64-bit,3.0,SmartCache
+Core,Desktop,153.0,2,4.0,3.9,51.0,4 MB SmartCache,14,64.0,2.0,34.1,64-bit,4.0,SmartCache
+Core,Desktop,142.5,2,4.0,3.3,35.0,4 MB SmartCache,14,64.0,2.0,34.1,64-bit,4.0,SmartCache
+Core,Embedded,225.0,2,4.0,2.7,35.0,3 MB SmartCache,14,64.0,2.0,34.1,64-bit,3.0,SmartCache
+Core,Desktop,142.5,2,4.0,3.8,51.0,4 MB SmartCache,14,64.0,2.0,34.1,64-bit,4.0,SmartCache
+Core,Mobile,281.0,2,4.0,1.1,4.5,4 MB SmartCache,14,16.0,2.0,29.8,64-bit,4.0,SmartCache
+Core,Mobile,281.0,2,4.0,1.1,4.5,4 MB SmartCache,14,16.0,2.0,29.8,64-bit,4.0,SmartCache
+Core,Mobile,393.0,2,4.0,1.2,4.5,4 MB SmartCache,14,16.0,2.0,29.8,64-bit,4.0,SmartCache
+Core,Mobile,426.0,2,4.0,2.0,15.0,4 MB SmartCache,14,16.0,2.0,25.6,64-bit,4.0,SmartCache
+Core,Mobile,426.0,2,4.0,3.1,28.0,4 MB,14,16.0,2.0,25.6,64-bit,4.0,Normal
